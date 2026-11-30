@@ -1,4 +1,4 @@
-# backup: 20261129 @ 1729 (UTC)
+# backup: 20261130 @ 0124 (UTC)
 # host: ramanujan
 
 tap "hashicorp/tap"
@@ -299,8 +299,6 @@ brew "libvorbis"
 brew "theora"
 # Multimedia framework for research and academic purposes
 brew "gpac"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.12"
 # GNU grep, egrep and fgrep
 brew "grep"
 # Library of 2D and 3D vector, matrix, and math operations
@@ -431,8 +429,6 @@ brew "libmetalink"
 brew "libmicrohttpd"
 # MNG/JNG reference library
 brew "libmng"
-# Validating, recursive, caching DNS resolver
-brew "unbound"
 # Library that provides automatic proxy configuration management
 brew "libproxy"
 # X.Org: pthread-stubs.pc
@@ -495,20 +491,8 @@ brew "media-info"
 brew "pugixml"
 # JSON for modern C++
 brew "nlohmann-json"
-# Protocol buffers (Google's data interchange format)
-brew "protobuf"
-# Cross-platform application and UI framework
-brew "qt"
-# Audio time stretcher tool and library
-brew "rubberband"
 # Compression/decompression library aiming for high speed
 brew "snappy"
-# High-performance, high-quality MPEG-4 video library
-brew "xvid"
-# High-performance, asynchronous messaging library
-brew "zeromq"
-# Scaling, colorspace conversion, and dithering library
-brew "zimg"
 # Convert DTS audio to AC3 within a matroska file
 brew "mkvdts2ac3"
 # Convert mkv files to mp4
@@ -549,6 +533,8 @@ brew "pybind11"
 brew "unpaper"
 # Adds an OCR text layer to scanned PDF files
 brew "ocrmypdf"
+# Protocol buffers (Google's data interchange format)
+brew "protobuf"
 # Process Management Interface for HPC environments
 brew "pmix"
 # High performance message passing library
@@ -594,11 +580,15 @@ brew "python-tk@3.11"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.10"
 # Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
+# Interpreted, interactive, object-oriented programming language
 brew "python@3.13"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.9"
 # Generic machine emulator and virtualizer
 brew "qemu"
+# Cross-platform application and UI framework
+brew "qt"
 # Cross-platform application and UI framework
 brew "qt@5"
 # Perl-powered file rename script with many helpful built-ins
@@ -607,6 +597,8 @@ brew "rename"
 brew "xxhash"
 # Utility that provides fast incremental file transfer
 brew "rsync"
+# Audio time stretcher tool and library
+brew "rubberband"
 # Command-line tool for the Amazon S3 service
 brew "s3cmd"
 # Spreadsheet program for the terminal, using ncurses
@@ -639,6 +631,8 @@ brew "utf8proc"
 brew "tmux"
 # Vulnerability scanner for container images, file systems, and Git repos
 brew "trivy"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
 # App for managing virtual machines
 brew "virt-manager"
 # Tool for creating isolated virtual python environments
@@ -657,8 +651,14 @@ brew "xmlto"
 brew "xmp"
 # PDF viewer
 brew "xpdf"
+# High-performance, high-quality MPEG-4 video library
+brew "xvid"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
 brew "yq"
+# High-performance, asynchronous messaging library
+brew "zeromq"
+# Scaling, colorspace conversion, and dithering library
+brew "zimg"
 # Terraform
 brew "hashicorp/tap/terraform", trusted: true
 # Terminal-based AI coding assistant

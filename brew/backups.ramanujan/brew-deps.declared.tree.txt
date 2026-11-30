@@ -6314,10 +6314,6 @@ hunspell
 
 hwloc
 
-icu4c@77
-
-icu4c@78
-
 icu4c@79
 
 id3lib
@@ -56182,8 +56178,6 @@ xvid
 xxhash
 
 xz
-
-yajl
 
 yq
 
