@@ -41,7 +41,7 @@ cffi 2.1.1_1
 chrony 4.9
 cjson 1.7.19
 cmake 4.5.1
-cmocka 2.0.2
+cmocka 2.0.3
 codec2 1.2.0
 colima 0.10.3
 coreutils 9.12_1
@@ -227,9 +227,9 @@ libusb 1.0.30
 libusrsctp 0.9.5.0_1
 libuv 1.53.0
 libvidstab 1.1.2
-libvirt 12.9.0
+libvirt 12.10.0
 libvirt-glib 5.0.0_1
-libvirt-python 12.9.0
+libvirt-python 12.10.0
 libvmaf 3.2.1
 libvorbis 1.3.7
 libvpx 1.17.0
