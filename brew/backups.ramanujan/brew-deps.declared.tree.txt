@@ -8875,10 +8875,9 @@ node
 │   └── readline 
 ├── uvwasi 
 │   └── libuv 
-├── zstd 
-│   ├── lz4 
-│   └── xz 
-└── highway 
+└── zstd 
+    ├── lz4 
+    └── xz 
 
 npth
 

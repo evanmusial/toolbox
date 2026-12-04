@@ -108,7 +108,7 @@ grep 3.12
 gsettings-desktop-schemas 51.0
 gstreamer 1.28.9
 gtk+3 3.24.52_1
-gtk-vnc 1.6.0
+gtk-vnc 1.6.1
 gtk4 4.24.2
 gtksourceview4 4.8.4_2
 guile 3.0.12
@@ -278,7 +278,7 @@ moreutils 0.70
 mp3info 0.8.5a
 mpdecimal 4.0.1
 mpfr 4.2.2
-mpg123 1.34.0
+mpg123 1.34.1
 mplayer 1.5_2
 mtr 0.96
 musepack r475
@@ -435,7 +435,7 @@ tesseract 5.5.5
 thefuck 3.32
 theora 1.2.0
 tmux 3.8
-trivy 0.76.2
+trivy 0.77.0
 unbound 1.26.2
 unpaper 7.0.0_4
 usb.ids 2026.11.25
