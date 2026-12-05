@@ -1,4 +1,4 @@
-# backup: 20261205 @ 0857 (UTC)
+# backup: 20261205 @ 2139 (UTC)
 # host: ramanujan
 
 tap "hashicorp/tap"
@@ -191,10 +191,6 @@ brew "duktape"
 brew "exempi"
 # Perl lib for reading and writing EXIF metadata
 brew "exiftool"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
 # Work with ID3 metadata in .mp3 files
 brew "eye-d3"
 # MP3 player for Linux and UNIX
@@ -299,6 +295,8 @@ brew "libvorbis"
 brew "theora"
 # Multimedia framework for research and academic purposes
 brew "gpac"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # GNU grep, egrep and fgrep
 brew "grep"
 # Library of 2D and 3D vector, matrix, and math operations
@@ -319,6 +317,8 @@ brew "opencore-amr"
 brew "openexr"
 # Oil Runtime Compiler (ORC)
 brew "orc"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Tool for downloading RTMP streaming media
 brew "rtmpdump"
 # Secure Reliable Transport
