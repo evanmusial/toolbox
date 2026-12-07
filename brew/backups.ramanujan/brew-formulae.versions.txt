@@ -295,7 +295,7 @@ npth 1.8
 ntp 4.2.8p18
 numpy 2.5.5
 nvm 0.41.0
-ocrmypdf 17.15.0
+ocrmypdf 17.15.1
 oniguruma 6.9.10
 onnx 1.23.2_1
 open-mpi 5.0.11
