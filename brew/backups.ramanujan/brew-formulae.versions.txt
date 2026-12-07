@@ -66,7 +66,7 @@ double-conversion 3.4.0
 dtc 1.8.1
 duktape 2.7.0
 exempi 2.6.6
-exiftool 13.65
+exiftool 13.66
 eye-d3 0.9.10
 faac 2.2
 faad2 2.11.4
@@ -286,7 +286,7 @@ mysql-client@8.4 8.4.13.1
 nbytes 0.1.5
 ncurses 6.6
 nettle 4.0
-nexttrace 1.7.6
+nexttrace 1.7.7
 nghttp2 1.71.0
 nlohmann-json 3.12.0
 nmap 7.993
