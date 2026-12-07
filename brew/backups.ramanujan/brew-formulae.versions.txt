@@ -167,7 +167,7 @@ libev 4.33
 libevent 2.1.13_1
 libffi 3.8.3
 libfido2 1.17.0_2
-libgcrypt 1.12.4
+libgcrypt 1.12.5
 libgit2 1.9.7_3
 libgpg-error 1.62
 libheif 1.23.7
@@ -253,7 +253,7 @@ libxtst 1.2.6
 libyaml 0.2.7
 libzen 0.4.41_1
 libzip 1.12.1
-lima 2.3.0
+lima 2.3.1
 litehtml 0.10_1
 little-cms2 2.20
 llhttp 9.5.0
