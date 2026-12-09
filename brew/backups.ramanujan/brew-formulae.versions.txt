@@ -23,7 +23,7 @@ aws-c-mqtt 1.1.5
 aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
-awscli 2.43.4
+awscli 2.43.5
 bash 5.3.20
 bdw-gc 8.2.12
 berkeley-db@5 5.3.28_1
@@ -41,7 +41,7 @@ cffi 2.1.1_1
 chrony 4.9
 cjson 1.7.19
 cmake 4.5.1
-cmocka 2.0.4
+cmocka 2.0.5
 codec2 1.2.0
 colima 0.10.3
 coreutils 9.12_1
@@ -54,7 +54,7 @@ cunit 2.1-3
 curl 8.23.0
 cyrus-sasl 2.1.28_4
 dav1d 1.5.5
-dbus 1.16.4
+dbus 1.16.6
 dialog 1.3-20260721
 docbook 5.2.1
 docbook-xsl 1.79.2_1
@@ -98,7 +98,7 @@ gnu-getopt 2.42.4
 gnu-sed 4.10
 gnupg 2.5.24_1
 gnutls 3.8.14
-go 1.27.4
+go 1.27.5
 gobject-introspection 1.86.0_6
 google-authenticator-libpam 1.11_1
 gpac 26.07.0_2
@@ -202,7 +202,7 @@ libpthread-stubs 0.5
 libraqm 0.11.0
 libraw 0.22.3
 libreplaygain r475
-librist 0.2.20
+librist 0.2.21
 librsvg 2.63.4_1
 librtlsdr 2.0.3
 libsamplerate 0.2.2
@@ -266,10 +266,9 @@ lzo 2.10
 m4 1.4.21
 mad 0.16.5
 mbedtls 4.3.0
-mbedtls@3 3.6.8
 md4c 0.6.0
 media-info 26.10
-merve 1.2.2_6
+merve 1.2.3
 mkvdts2ac3 1.6.0_3
 mkvtomp4 2.0_3
 mkvtoolnix 104.0
@@ -349,7 +348,7 @@ python@3.10 3.10.22_1
 python@3.11 3.11.18
 python@3.12 3.12.16
 python@3.13 3.13.18
-python@3.14 3.14.10
+python@3.14 3.14.11
 python@3.15 3.15.2
 python@3.9 3.9.25
 qemu 11.1.4
