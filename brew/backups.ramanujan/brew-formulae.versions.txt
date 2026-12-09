@@ -289,7 +289,7 @@ nexttrace 1.7.7
 nghttp2 1.71.0
 nlohmann-json 3.12.0
 nmap 7.993
-node 26.14.0_2
+node 26.15.0
 npth 1.8
 ntp 4.2.8p18
 numpy 2.5.5
