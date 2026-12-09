@@ -61,7 +61,7 @@ docbook-xsl 1.79.2_1
 docker 29.10.1
 docker-completion 29.10.1
 docker-compose 5.8.1
-dotnet 11.0.100
+dotnet 11.0.101
 double-conversion 3.4.0
 dtc 1.8.1
 duktape 2.7.0
@@ -349,7 +349,7 @@ python@3.11 3.11.18
 python@3.12 3.12.16
 python@3.13 3.13.18
 python@3.14 3.14.11
-python@3.15 3.15.2
+python@3.15 3.15.3
 python@3.9 3.9.25
 qemu 11.1.4
 qpdf 12.4.3
@@ -435,7 +435,7 @@ thefuck 3.32
 theora 1.2.0
 tmux 3.8
 trivy 0.77.0
-unbound 1.26.2
+unbound 1.26.3
 unpaper 7.0.0_4
 usb.ids 2026.11.25
 usbredir 0.15.0
