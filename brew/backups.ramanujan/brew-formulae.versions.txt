@@ -77,7 +77,7 @@ flac 1.5.0
 fmt 12.2.1
 fontconfig 2.18.4
 freetype 2.15.0
-frei0r 3.8.1
+frei0r 3.9.0
 fribidi 1.0.18
 gawk 5.4.2
 gcc 16.2.0
@@ -447,7 +447,7 @@ virt-manager 5.1.0_6
 virtualenv 21.17.0
 volk 3.3.0_3
 vte3 0.84.3
-watch 4.0.7
+watch 4.0.8
 webp 1.6.0
 wget 1.25.0_2
 whois 5.6.6
