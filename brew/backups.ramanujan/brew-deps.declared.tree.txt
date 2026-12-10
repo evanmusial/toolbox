@@ -6378,7 +6378,10 @@ imagemagick
 │   ├── giflib 
 │   ├── jpeg-turbo 
 │   └── libpng 
-└── xz 
+├── xz 
+└── zstd 
+    ├── lz4 
+    └── xz 
 
 imath
 
