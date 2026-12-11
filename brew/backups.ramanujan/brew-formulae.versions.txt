@@ -257,6 +257,7 @@ lima 2.3.1
 litehtml 0.10_1
 little-cms2 2.20
 llhttp 9.5.0
+llvm 23.1.7_1
 logrotate 3.22.0
 lolcat 100.0.1
 lua 5.5.1
@@ -462,6 +463,7 @@ xvid 1.3.7
 xxhash 0.8.4
 xz 5.8.5
 yq 4.54.3
+z3 5.5.0
 zeromq 4.3.5_2
 zimg 3.0.6
 zlib-ng-compat 2.3.3_1

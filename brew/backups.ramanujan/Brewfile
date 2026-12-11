@@ -1,4 +1,4 @@
-# backup: 20261211 @ 1144 (UTC)
+# backup: 20261211 @ 1253 (UTC)
 # host: ramanujan
 
 tap "hashicorp/tap"
@@ -469,6 +469,8 @@ brew "libxmu"
 brew "libxp"
 # C library for reading, creating, and modifying zip archives
 brew "libzip"
+# Next-gen compiler infrastructure
+brew "llvm"
 # Library like getopt(3) with a number of enhancements
 brew "popt"
 # Rotates, compresses, and mails system logs

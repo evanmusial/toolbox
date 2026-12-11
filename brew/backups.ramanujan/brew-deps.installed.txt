@@ -261,6 +261,7 @@ lima:
 litehtml: gumbo-parser
 little-cms2: giflib jpeg-turbo libpng libtiff lz4 webp xz zstd
 llhttp: 
+llvm: lz4 xz z3 zstd
 logrotate: popt
 lolcat: 
 lua: 
@@ -470,6 +471,7 @@ xvid:
 xxhash: 
 xz: 
 yq: 
+z3: 
 zeromq: libsodium
 zimg: 
 zlib-ng-compat: 

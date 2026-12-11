@@ -67,6 +67,7 @@ libraw
 librist
 libsoxr
 libvidstab
+llvm
 logrotate
 lolcat
 lzlib
