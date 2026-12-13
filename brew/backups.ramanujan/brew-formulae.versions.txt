@@ -51,7 +51,7 @@ cpufetch 1.07
 crc32c 1.1.2
 cryptography 51.0.1
 cunit 2.1-3
-curl 8.23.0
+curl 8.24.0
 cyrus-sasl 2.1.28_4
 dav1d 1.5.5
 dbus 1.16.6
@@ -68,8 +68,8 @@ duktape 2.7.0
 exempi 2.6.6
 exiftool 13.68
 eye-d3 0.9.10
-faac 2.2
-faad2 2.11.4
+faac 3.0.1
+faad2 2.12.0
 ffmpeg 9.1
 fftw 3.3.11
 findutils 4.11.0
@@ -106,7 +106,7 @@ graphene 1.10.8
 graphite2 1.3.15
 grep 3.12
 gsettings-desktop-schemas 51.0
-gstreamer 1.28.10
+gstreamer 1.28.10_1
 gtk+3 3.24.52_1
 gtk-vnc 1.6.1
 gtk4 4.24.2
@@ -323,7 +323,7 @@ phodav 3.2
 pillow 13.0.0
 pinentry 1.3.3
 pinentry-mac 1.3.1.1
-pipx 1.20.0
+pipx 1.21.1
 pixman 0.46.4
 pkgconf 3.0.11
 pmix 6.1.0

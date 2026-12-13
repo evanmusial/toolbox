@@ -1061,6 +1061,7 @@ eye-d3
 faac
 
 faad2
+└── faac 
 
 ffmpeg
 ├── dav1d 
@@ -1956,6 +1957,7 @@ gstreamer
 ├── dav1d 
 ├── faac 
 ├── faad2 
+│   └── faac 
 ├── ffmpeg 
 │   ├── dav1d 
 │   ├── lame 
@@ -45306,6 +45308,7 @@ spice-gtk
 │   ├── dav1d 
 │   ├── faac 
 │   ├── faad2 
+│   │   └── faac 
 │   ├── ffmpeg 
 │   │   ├── dav1d 
 │   │   ├── lame 
@@ -50515,6 +50518,7 @@ virt-manager
 │   │   ├── dav1d 
 │   │   ├── faac 
 │   │   ├── faad2 
+│   │   │   └── faac 
 │   │   ├── ffmpeg 
 │   │   │   ├── dav1d 
 │   │   │   ├── lame 
