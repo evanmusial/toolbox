@@ -1,4 +1,4 @@
-# backup: 20261213 @ 1907 (UTC)
+# backup: 20261214 @ 0110 (UTC)
 # host: ramanujan
 
 tap "hashicorp/tap"
@@ -317,8 +317,6 @@ brew "opencore-amr"
 brew "openexr"
 # Oil Runtime Compiler (ORC)
 brew "orc"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
 # Tool for downloading RTMP streaming media
 brew "rtmpdump"
 # Secure Reliable Transport
@@ -361,6 +359,8 @@ brew "libimagequant"
 brew "libraqm"
 # Friendly PIL fork (Python Imaging Library)
 brew "pillow"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Tools for and transforming and inspecting PDF files
 brew "qpdf"
 # Convert images to PDF via direct JPEG inclusion
