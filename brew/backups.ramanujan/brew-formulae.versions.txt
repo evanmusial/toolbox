@@ -193,7 +193,7 @@ libnghttp3 1.19.0
 libngtcp2 1.26.0
 libnice 0.1.24
 libogg 1.3.6
-libomp 23.1.7
+libomp 23.1.8
 libosinfo 1.12.0_1
 libpng 1.6.59
 libproxy 0.5.12
@@ -392,7 +392,7 @@ qttools 6.12.1
 qttranslations 6.12.1
 qtvirtualkeyboard 6.12.1
 qtwebchannel 6.12.1
-qtwebengine 6.140.0
+qtwebengine 6.140.1
 qtwebsockets 6.12.1
 qtwebview 6.12.1
 rav1e 0.8.1
@@ -445,7 +445,7 @@ utf8proc 2.12.0
 uvwasi 0.0.23
 vde 2.3.3
 virt-manager 5.1.0_6
-virtualenv 21.17.5
+virtualenv 21.18.0
 volk 3.3.0_3
 vte3 0.84.3
 watch 4.0.8
