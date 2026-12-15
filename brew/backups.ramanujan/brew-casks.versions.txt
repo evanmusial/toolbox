@@ -1,4 +1,4 @@
-claude-code 2.1.332
+claude-code 2.1.345
 codex 0.177.4
 docker-desktop 4.102.0,247973
 google-analytics-opt-out 1.0.2
