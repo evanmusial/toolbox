@@ -203,7 +203,7 @@ libraqm 0.11.0
 libraw 0.22.3
 libreplaygain r475
 librist 0.2.21
-librsvg 2.63.4_1
+librsvg 2.63.5
 librtlsdr 2.0.3
 libsamplerate 0.2.2
 libshout 2.4.6_4
