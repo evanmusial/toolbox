@@ -7103,6 +7103,7 @@ libmatroska
 └── libebml 
 
 libmediainfo
+├── brotli 
 ├── libmms 
 │   └── glib 
 │       ├── pcre2 
@@ -8268,6 +8269,7 @@ md4c
 
 media-info
 ├── libmediainfo 
+│   ├── brotli 
 │   ├── libmms 
 │   │   └── glib 
 │   │       ├── pcre2 

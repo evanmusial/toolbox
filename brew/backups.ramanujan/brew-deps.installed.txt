@@ -186,7 +186,7 @@ liblinear:
 liblqr: ca-certificates gettext glib mpdecimal openssl@3 pcre2 readline sqlite xz
 libmagic: 
 libmatroska: libebml
-libmediainfo: gettext glib json-c libmms libunistring libzen pcre2
+libmediainfo: brotli gettext glib json-c libmms libunistring libzen pcre2
 libmetalink: 
 libmicrohttpd: ca-certificates gettext gmp gnutls json-c libidn2 libtasn1 libunistring nettle p11-kit
 libmms: ca-certificates gettext glib mpdecimal openssl@3 pcre2 readline sqlite xz
@@ -273,7 +273,7 @@ mad:
 makemkv: 
 mbedtls: 
 md4c: 
-media-info: gettext glib json-c libmediainfo libmms libunistring libzen pcre2
+media-info: brotli gettext glib json-c libmediainfo libmms libunistring libzen pcre2
 merve: icu4c@79 simdutf
 mkvdts2ac3: aom assimp boost brotli ca-certificates cairo cjson dav1d dbus double-conversion ffmpeg flac fmt fontconfig freetype fribidi gettext giflib glib gmp gnutls graphite2 harfbuzz highway hunspell icu4c imath jpeg-turbo lame leptonica libarchive libass libb2 libebml libevent libidn2 libmatroska libmicrohttpd libnghttp2 libogg libpng libsamplerate libsndfile libsodium libssh libtasn1 libtiff libunibreak libunistring libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo md4c mkvtoolnix mpdecimal mpg123 nettle nlohmann-json opencore-amr openexr openjpeg openssl@3 opus p11-kit pango pcre2 pixman pugixml rav1e readline sdl2 snappy speex sqlite srt svt-av1 tesseract theora utf8cpp webp x264 x265 xorgproto xz zstd
 mkvtomp4: aom assimp boost brotli ca-certificates cairo cjson dav1d dbus double-conversion ffmpeg flac fmt fontconfig freetype fribidi gettext giflib glib gmp gnutls gpac graphite2 harfbuzz highway hunspell icu4c imath jpeg-turbo lame leptonica libarchive libass libb2 libebml libevent libidn2 libmatroska libmicrohttpd libnghttp2 libogg libpng libsamplerate libsndfile libsodium libssh libtasn1 libtiff libunibreak libunistring libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo md4c mkvtoolnix mpdecimal mpg123 nettle nlohmann-json opencore-amr openexr openjpeg openssl@3 opus p11-kit pango pcre2 pixman pugixml rav1e readline sdl2 snappy speex sqlite srt svt-av1 tesseract theora utf8cpp webp x264 x265 xorgproto xz zstd
