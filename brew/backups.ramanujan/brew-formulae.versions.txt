@@ -139,7 +139,7 @@ jbig2dec 0.20
 jbig2enc 0.32
 jemalloc 5.4.0
 jpeg 10
-jpeg-turbo 3.2.1
+jpeg-turbo 3.2.2
 jpeg-xl 0.13.0
 jq 1.8.2
 json-c 0.19
@@ -290,7 +290,7 @@ nexttrace 1.7.7
 nghttp2 1.71.0
 nlohmann-json 3.12.0
 nmap 7.993
-node 26.15.0
+node 26.15.1
 npth 1.8
 ntp 4.2.8p18
 numpy 2.5.5
