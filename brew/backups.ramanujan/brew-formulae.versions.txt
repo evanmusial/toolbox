@@ -1,6 +1,6 @@
 a52dec 0.8.0
 abseil 20260817.0
-ada-url 4.1.1_1
+ada-url 4.1.1_2
 adns 1.7.0
 adwaita-icon-theme 51.0
 airspy 1.0.10
@@ -23,7 +23,7 @@ aws-c-mqtt 1.1.5
 aws-c-s3 1.5.3_1
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
-awscli 2.44.3
+awscli 2.44.5
 bash 5.3.20
 bdw-gc 8.2.12
 berkeley-db@5 5.3.28_1
@@ -35,12 +35,12 @@ c-ares 1.34.9
 ca-certificates 2026-12-03
 cairo 1.18.6
 capstone 5.0.9
-certbot 5.12.0
+certbot 5.12.1
 certifi 2026.11.20
 cffi 2.1.1_1
 chrony 4.9
 cjson 1.7.19
-cmake 4.5.1
+cmake 4.5.2
 cmocka 2.0.5
 codec2 1.3.0
 colima 0.10.3
@@ -91,7 +91,7 @@ giflib 6.1.3
 git 2.56.1
 git-lfs 3.8.1
 glfw 3.5.1
-glib 2.90.2
+glib 2.90.3
 glib-networking 2.90.1
 gmp 6.3.0
 gnu-getopt 2.42.4
@@ -131,7 +131,7 @@ imagemagick 7.1.2-38
 imath 3.2.3
 img2pdf 0.6.3_1
 imlib2 1.13.0
-iperf3 3.22.1
+iperf3 3.22.2
 isl 0.28
 jansson 2.15.1
 jasper 4.2.9
@@ -145,7 +145,7 @@ jq 1.8.2
 json-c 0.19
 json-glib 1.10.8
 jsoncpp 1.9.8
-krb5 1.22.4
+krb5 1.22.5
 lame 4.1
 leptonica 1.87.0
 libarchive 3.8.11
@@ -156,7 +156,7 @@ libb2 0.98.1
 libbladerf 2025.10
 libbluray 1.5.0
 libcaca 0.99.beta20
-libcbor 0.15.1
+libcbor 0.15.2
 libcuefile r475
 libdatrie 0.2.14
 libde265 1.1.3
@@ -189,8 +189,8 @@ libmms 0.6.4
 libmng 2.0.3_1
 libmpc 1.4.1
 libnghttp2 1.71.0
-libnghttp3 1.19.0
-libngtcp2 1.26.0
+libnghttp3 1.20.0
+libngtcp2 1.27.0
 libnice 0.1.24
 libogg 1.3.6
 libomp 23.1.8
@@ -257,7 +257,7 @@ lima 2.3.1
 litehtml 0.10_1
 little-cms2 2.20
 llhttp 9.5.0
-llvm 23.1.7_1
+llvm 23.1.8
 logrotate 3.22.0
 lolcat 100.0.1
 lua 5.5.1
@@ -269,7 +269,7 @@ mad 0.16.5
 mbedtls 4.3.0
 md4c 0.6.0
 media-info 26.12
-merve 1.2.3
+merve 1.2.3_1
 mkvdts2ac3 1.6.0_3
 mkvtomp4 2.0_3
 mkvtoolnix 104.0
@@ -290,7 +290,7 @@ nexttrace 1.7.7
 nghttp2 1.71.0
 nlohmann-json 3.12.0
 nmap 7.993
-node 26.15.1
+node 26.15.1_1
 npth 1.8
 ntp 4.2.8p18
 numpy 2.5.5
@@ -317,13 +317,13 @@ p11-kit 0.26.6
 p7zip 17.06
 pango 1.59.0
 pcre 8.45
-pcre2 10.49
+pcre2 10.50
 perl 5.44.0
 phodav 3.2
 pillow 13.0.0
 pinentry 1.3.3
 pinentry-mac 1.3.1.1
-pipx 1.21.5
+pipx 1.21.8
 pixman 0.46.4
 pkgconf 3.0.11
 pmix 6.1.0
@@ -409,7 +409,7 @@ sdl2-compat 2.32.76
 sdl3 3.4.22
 shared-mime-info 2.5.1
 simdjson 5.4.1
-simdutf 9.5.1
+simdutf 9.6.0
 snappy 1.3.1
 soapyrtlsdr 0.3.4
 soapysdr 0.9.0
@@ -431,7 +431,7 @@ tcl-tk 9.1.0
 tcl-tk@8 8.6.19
 telnet 308
 terraform 1.17.3
-tesseract 5.5.5
+tesseract 5.5.6
 thefuck 3.32
 theora 1.2.0
 tmux 3.8a
@@ -445,9 +445,9 @@ utf8proc 2.12.0
 uvwasi 0.0.23
 vde 2.3.3
 virt-manager 5.1.0_6
-virtualenv 21.18.1
+virtualenv 21.19.0
 volk 3.3.0_3
-vte3 0.84.3
+vte3 0.84.3_1
 watch 4.0.8
 webp 1.6.0
 wget 1.25.0_2
