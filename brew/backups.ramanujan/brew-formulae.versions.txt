@@ -68,7 +68,7 @@ duktape 2.7.0
 exempi 2.6.6
 exiftool 13.68
 eye-d3 0.9.11
-faac 3.1
+faac 3.1.1
 faad2 2.12.0
 ffmpeg 9.1_1
 fftw 3.3.11
