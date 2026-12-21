@@ -23,7 +23,7 @@ aws-c-mqtt 1.1.5
 aws-c-s3 1.5.3_1
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
-awscli 2.44.5
+awscli 2.44.6
 bash 5.3.20
 bdw-gc 8.2.12
 berkeley-db@5 5.3.28_1
@@ -88,7 +88,7 @@ gettext 1.0
 gh 2.108.0
 ghostscript 10.08.1
 giflib 6.1.3
-git 2.56.1
+git 2.98.0
 git-lfs 3.8.1
 glfw 3.5.1
 glib 2.90.3
