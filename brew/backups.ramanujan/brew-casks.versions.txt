@@ -1,5 +1,5 @@
 claude-code 2.1.352
-codex 0.179.0
+codex 0.180.0
 docker-desktop 4.103.0,249122
 google-analytics-opt-out 1.0.2
 makemkv 1.18.4
