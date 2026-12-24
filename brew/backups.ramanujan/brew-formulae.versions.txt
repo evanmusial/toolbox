@@ -253,7 +253,7 @@ libxtst 1.2.6
 libyaml 0.2.7
 libzen 0.4.42
 libzip 1.12.1
-lima 2.3.1
+lima 2.3.2
 litehtml 0.10_1
 little-cms2 2.20
 llhttp 9.5.0
