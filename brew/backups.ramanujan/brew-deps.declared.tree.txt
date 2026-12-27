@@ -2993,6 +2993,70 @@ gstreamer
 │   └── gettext 
 │       ├── json-c 
 │       └── libunistring 
+├── harfbuzz 
+│   ├── cairo 
+│   │   ├── fontconfig 
+│   │   │   ├── freetype 
+│   │   │   │   ├── brotli 
+│   │   │   │   └── libpng 
+│   │   │   └── gettext 
+│   │   │       ├── json-c 
+│   │   │       └── libunistring 
+│   │   ├── freetype 
+│   │   │   ├── brotli 
+│   │   │   └── libpng 
+│   │   ├── glib 
+│   │   │   ├── pcre2 
+│   │   │   └── gettext 
+│   │   │       ├── json-c 
+│   │   │       └── libunistring 
+│   │   ├── libpng 
+│   │   ├── libx11 
+│   │   │   ├── libxcb 
+│   │   │   │   ├── libxau 
+│   │   │   │   │   └── xorgproto 
+│   │   │   │   └── libxdmcp 
+│   │   │   │       └── xorgproto 
+│   │   │   └── xorgproto 
+│   │   ├── libxcb 
+│   │   │   ├── libxau 
+│   │   │   │   └── xorgproto 
+│   │   │   └── libxdmcp 
+│   │   │       └── xorgproto 
+│   │   ├── libxext 
+│   │   │   ├── libx11 
+│   │   │   │   ├── libxcb 
+│   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   └── libxdmcp 
+│   │   │   │   │       └── xorgproto 
+│   │   │   │   └── xorgproto 
+│   │   │   └── xorgproto 
+│   │   ├── libxrender 
+│   │   │   ├── libx11 
+│   │   │   │   ├── libxcb 
+│   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   └── libxdmcp 
+│   │   │   │   │       └── xorgproto 
+│   │   │   │   └── xorgproto 
+│   │   │   └── xorgproto 
+│   │   ├── lzo 
+│   │   ├── pixman 
+│   │   └── gettext 
+│   │       ├── json-c 
+│   │       └── libunistring 
+│   ├── freetype 
+│   │   ├── brotli 
+│   │   └── libpng 
+│   ├── glib 
+│   │   ├── pcre2 
+│   │   └── gettext 
+│   │       ├── json-c 
+│   │       └── libunistring 
+│   ├── graphite2 
+│   ├── icu4c@79 
+│   └── libpng 
 ├── imath 
 ├── jpeg-turbo 
 ├── json-glib 
@@ -3991,70 +4055,6 @@ gstreamer
 ├── gettext 
 │   ├── json-c 
 │   └── libunistring 
-├── harfbuzz 
-│   ├── cairo 
-│   │   ├── fontconfig 
-│   │   │   ├── freetype 
-│   │   │   │   ├── brotli 
-│   │   │   │   └── libpng 
-│   │   │   └── gettext 
-│   │   │       ├── json-c 
-│   │   │       └── libunistring 
-│   │   ├── freetype 
-│   │   │   ├── brotli 
-│   │   │   └── libpng 
-│   │   ├── glib 
-│   │   │   ├── pcre2 
-│   │   │   └── gettext 
-│   │   │       ├── json-c 
-│   │   │       └── libunistring 
-│   │   ├── libpng 
-│   │   ├── libx11 
-│   │   │   ├── libxcb 
-│   │   │   │   ├── libxau 
-│   │   │   │   │   └── xorgproto 
-│   │   │   │   └── libxdmcp 
-│   │   │   │       └── xorgproto 
-│   │   │   └── xorgproto 
-│   │   ├── libxcb 
-│   │   │   ├── libxau 
-│   │   │   │   └── xorgproto 
-│   │   │   └── libxdmcp 
-│   │   │       └── xorgproto 
-│   │   ├── libxext 
-│   │   │   ├── libx11 
-│   │   │   │   ├── libxcb 
-│   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   └── libxdmcp 
-│   │   │   │   │       └── xorgproto 
-│   │   │   │   └── xorgproto 
-│   │   │   └── xorgproto 
-│   │   ├── libxrender 
-│   │   │   ├── libx11 
-│   │   │   │   ├── libxcb 
-│   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   └── libxdmcp 
-│   │   │   │   │       └── xorgproto 
-│   │   │   │   └── xorgproto 
-│   │   │   └── xorgproto 
-│   │   ├── lzo 
-│   │   ├── pixman 
-│   │   └── gettext 
-│   │       ├── json-c 
-│   │       └── libunistring 
-│   ├── freetype 
-│   │   ├── brotli 
-│   │   └── libpng 
-│   ├── glib 
-│   │   ├── pcre2 
-│   │   └── gettext 
-│   │       ├── json-c 
-│   │       └── libunistring 
-│   ├── graphite2 
-│   ├── icu4c@79 
-│   └── libpng 
 └── musepack 
     ├── libcuefile 
     └── libreplaygain 
@@ -6578,6 +6578,10 @@ imlib2
 │   │   │       └── xorgproto 
 │   │   └── xorgproto 
 │   └── xorgproto 
+├── webp 
+│   ├── giflib 
+│   ├── jpeg-turbo 
+│   └── libpng 
 └── xz 
 
 iperf3
@@ -6915,6 +6919,10 @@ libcaca
     │   │   │       └── xorgproto 
     │   │   └── xorgproto 
     │   └── xorgproto 
+    ├── webp 
+    │   ├── giflib 
+    │   ├── jpeg-turbo 
+    │   └── libpng 
     └── xz 
 
 libcbor
@@ -8792,6 +8800,10 @@ mplayer
 │       │   │   │       └── xorgproto 
 │       │   │   └── xorgproto 
 │       │   └── xorgproto 
+│       ├── webp 
+│       │   ├── giflib 
+│       │   ├── jpeg-turbo 
+│       │   └── libpng 
 │       └── xz 
 └── libpng 
 
@@ -46346,6 +46358,70 @@ spice-gtk
 │   │   └── gettext 
 │   │       ├── json-c 
 │   │       └── libunistring 
+│   ├── harfbuzz 
+│   │   ├── cairo 
+│   │   │   ├── fontconfig 
+│   │   │   │   ├── freetype 
+│   │   │   │   │   ├── brotli 
+│   │   │   │   │   └── libpng 
+│   │   │   │   └── gettext 
+│   │   │   │       ├── json-c 
+│   │   │   │       └── libunistring 
+│   │   │   ├── freetype 
+│   │   │   │   ├── brotli 
+│   │   │   │   └── libpng 
+│   │   │   ├── glib 
+│   │   │   │   ├── pcre2 
+│   │   │   │   └── gettext 
+│   │   │   │       ├── json-c 
+│   │   │   │       └── libunistring 
+│   │   │   ├── libpng 
+│   │   │   ├── libx11 
+│   │   │   │   ├── libxcb 
+│   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   └── libxdmcp 
+│   │   │   │   │       └── xorgproto 
+│   │   │   │   └── xorgproto 
+│   │   │   ├── libxcb 
+│   │   │   │   ├── libxau 
+│   │   │   │   │   └── xorgproto 
+│   │   │   │   └── libxdmcp 
+│   │   │   │       └── xorgproto 
+│   │   │   ├── libxext 
+│   │   │   │   ├── libx11 
+│   │   │   │   │   ├── libxcb 
+│   │   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   │   └── libxdmcp 
+│   │   │   │   │   │       └── xorgproto 
+│   │   │   │   │   └── xorgproto 
+│   │   │   │   └── xorgproto 
+│   │   │   ├── libxrender 
+│   │   │   │   ├── libx11 
+│   │   │   │   │   ├── libxcb 
+│   │   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   │   └── libxdmcp 
+│   │   │   │   │   │       └── xorgproto 
+│   │   │   │   │   └── xorgproto 
+│   │   │   │   └── xorgproto 
+│   │   │   ├── lzo 
+│   │   │   ├── pixman 
+│   │   │   └── gettext 
+│   │   │       ├── json-c 
+│   │   │       └── libunistring 
+│   │   ├── freetype 
+│   │   │   ├── brotli 
+│   │   │   └── libpng 
+│   │   ├── glib 
+│   │   │   ├── pcre2 
+│   │   │   └── gettext 
+│   │   │       ├── json-c 
+│   │   │       └── libunistring 
+│   │   ├── graphite2 
+│   │   ├── icu4c@79 
+│   │   └── libpng 
 │   ├── imath 
 │   ├── jpeg-turbo 
 │   ├── json-glib 
@@ -47344,70 +47420,6 @@ spice-gtk
 │   ├── gettext 
 │   │   ├── json-c 
 │   │   └── libunistring 
-│   ├── harfbuzz 
-│   │   ├── cairo 
-│   │   │   ├── fontconfig 
-│   │   │   │   ├── freetype 
-│   │   │   │   │   ├── brotli 
-│   │   │   │   │   └── libpng 
-│   │   │   │   └── gettext 
-│   │   │   │       ├── json-c 
-│   │   │   │       └── libunistring 
-│   │   │   ├── freetype 
-│   │   │   │   ├── brotli 
-│   │   │   │   └── libpng 
-│   │   │   ├── glib 
-│   │   │   │   ├── pcre2 
-│   │   │   │   └── gettext 
-│   │   │   │       ├── json-c 
-│   │   │   │       └── libunistring 
-│   │   │   ├── libpng 
-│   │   │   ├── libx11 
-│   │   │   │   ├── libxcb 
-│   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   └── libxdmcp 
-│   │   │   │   │       └── xorgproto 
-│   │   │   │   └── xorgproto 
-│   │   │   ├── libxcb 
-│   │   │   │   ├── libxau 
-│   │   │   │   │   └── xorgproto 
-│   │   │   │   └── libxdmcp 
-│   │   │   │       └── xorgproto 
-│   │   │   ├── libxext 
-│   │   │   │   ├── libx11 
-│   │   │   │   │   ├── libxcb 
-│   │   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   │   └── libxdmcp 
-│   │   │   │   │   │       └── xorgproto 
-│   │   │   │   │   └── xorgproto 
-│   │   │   │   └── xorgproto 
-│   │   │   ├── libxrender 
-│   │   │   │   ├── libx11 
-│   │   │   │   │   ├── libxcb 
-│   │   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   │   └── libxdmcp 
-│   │   │   │   │   │       └── xorgproto 
-│   │   │   │   │   └── xorgproto 
-│   │   │   │   └── xorgproto 
-│   │   │   ├── lzo 
-│   │   │   ├── pixman 
-│   │   │   └── gettext 
-│   │   │       ├── json-c 
-│   │   │       └── libunistring 
-│   │   ├── freetype 
-│   │   │   ├── brotli 
-│   │   │   └── libpng 
-│   │   ├── glib 
-│   │   │   ├── pcre2 
-│   │   │   └── gettext 
-│   │   │       ├── json-c 
-│   │   │       └── libunistring 
-│   │   ├── graphite2 
-│   │   ├── icu4c@79 
-│   │   └── libpng 
 │   └── musepack 
 │       ├── libcuefile 
 │       └── libreplaygain 
@@ -51556,6 +51568,70 @@ virt-manager
 │   │   │   └── gettext 
 │   │   │       ├── json-c 
 │   │   │       └── libunistring 
+│   │   ├── harfbuzz 
+│   │   │   ├── cairo 
+│   │   │   │   ├── fontconfig 
+│   │   │   │   │   ├── freetype 
+│   │   │   │   │   │   ├── brotli 
+│   │   │   │   │   │   └── libpng 
+│   │   │   │   │   └── gettext 
+│   │   │   │   │       ├── json-c 
+│   │   │   │   │       └── libunistring 
+│   │   │   │   ├── freetype 
+│   │   │   │   │   ├── brotli 
+│   │   │   │   │   └── libpng 
+│   │   │   │   ├── glib 
+│   │   │   │   │   ├── pcre2 
+│   │   │   │   │   └── gettext 
+│   │   │   │   │       ├── json-c 
+│   │   │   │   │       └── libunistring 
+│   │   │   │   ├── libpng 
+│   │   │   │   ├── libx11 
+│   │   │   │   │   ├── libxcb 
+│   │   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   │   └── libxdmcp 
+│   │   │   │   │   │       └── xorgproto 
+│   │   │   │   │   └── xorgproto 
+│   │   │   │   ├── libxcb 
+│   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   └── libxdmcp 
+│   │   │   │   │       └── xorgproto 
+│   │   │   │   ├── libxext 
+│   │   │   │   │   ├── libx11 
+│   │   │   │   │   │   ├── libxcb 
+│   │   │   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   │   │   └── libxdmcp 
+│   │   │   │   │   │   │       └── xorgproto 
+│   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   └── xorgproto 
+│   │   │   │   ├── libxrender 
+│   │   │   │   │   ├── libx11 
+│   │   │   │   │   │   ├── libxcb 
+│   │   │   │   │   │   │   ├── libxau 
+│   │   │   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   │   │   └── libxdmcp 
+│   │   │   │   │   │   │       └── xorgproto 
+│   │   │   │   │   │   └── xorgproto 
+│   │   │   │   │   └── xorgproto 
+│   │   │   │   ├── lzo 
+│   │   │   │   ├── pixman 
+│   │   │   │   └── gettext 
+│   │   │   │       ├── json-c 
+│   │   │   │       └── libunistring 
+│   │   │   ├── freetype 
+│   │   │   │   ├── brotli 
+│   │   │   │   └── libpng 
+│   │   │   ├── glib 
+│   │   │   │   ├── pcre2 
+│   │   │   │   └── gettext 
+│   │   │   │       ├── json-c 
+│   │   │   │       └── libunistring 
+│   │   │   ├── graphite2 
+│   │   │   ├── icu4c@79 
+│   │   │   └── libpng 
 │   │   ├── imath 
 │   │   ├── jpeg-turbo 
 │   │   ├── json-glib 
@@ -52554,70 +52630,6 @@ virt-manager
 │   │   ├── gettext 
 │   │   │   ├── json-c 
 │   │   │   └── libunistring 
-│   │   ├── harfbuzz 
-│   │   │   ├── cairo 
-│   │   │   │   ├── fontconfig 
-│   │   │   │   │   ├── freetype 
-│   │   │   │   │   │   ├── brotli 
-│   │   │   │   │   │   └── libpng 
-│   │   │   │   │   └── gettext 
-│   │   │   │   │       ├── json-c 
-│   │   │   │   │       └── libunistring 
-│   │   │   │   ├── freetype 
-│   │   │   │   │   ├── brotli 
-│   │   │   │   │   └── libpng 
-│   │   │   │   ├── glib 
-│   │   │   │   │   ├── pcre2 
-│   │   │   │   │   └── gettext 
-│   │   │   │   │       ├── json-c 
-│   │   │   │   │       └── libunistring 
-│   │   │   │   ├── libpng 
-│   │   │   │   ├── libx11 
-│   │   │   │   │   ├── libxcb 
-│   │   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   │   └── libxdmcp 
-│   │   │   │   │   │       └── xorgproto 
-│   │   │   │   │   └── xorgproto 
-│   │   │   │   ├── libxcb 
-│   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   └── libxdmcp 
-│   │   │   │   │       └── xorgproto 
-│   │   │   │   ├── libxext 
-│   │   │   │   │   ├── libx11 
-│   │   │   │   │   │   ├── libxcb 
-│   │   │   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   │   │   └── libxdmcp 
-│   │   │   │   │   │   │       └── xorgproto 
-│   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   └── xorgproto 
-│   │   │   │   ├── libxrender 
-│   │   │   │   │   ├── libx11 
-│   │   │   │   │   │   ├── libxcb 
-│   │   │   │   │   │   │   ├── libxau 
-│   │   │   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   │   │   └── libxdmcp 
-│   │   │   │   │   │   │       └── xorgproto 
-│   │   │   │   │   │   └── xorgproto 
-│   │   │   │   │   └── xorgproto 
-│   │   │   │   ├── lzo 
-│   │   │   │   ├── pixman 
-│   │   │   │   └── gettext 
-│   │   │   │       ├── json-c 
-│   │   │   │       └── libunistring 
-│   │   │   ├── freetype 
-│   │   │   │   ├── brotli 
-│   │   │   │   └── libpng 
-│   │   │   ├── glib 
-│   │   │   │   ├── pcre2 
-│   │   │   │   └── gettext 
-│   │   │   │       ├── json-c 
-│   │   │   │       └── libunistring 
-│   │   │   ├── graphite2 
-│   │   │   ├── icu4c@79 
-│   │   │   └── libpng 
 │   │   └── musepack 
 │   │       ├── libcuefile 
 │   │       └── libreplaygain 
