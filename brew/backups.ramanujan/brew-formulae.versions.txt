@@ -136,7 +136,7 @@ isl 0.28.1
 jansson 2.15.1
 jasper 4.3.0
 jbig2dec 0.20
-jbig2enc 0.32
+jbig2enc 0.33
 jemalloc 5.4.0
 jpeg 10
 jpeg-turbo 3.2.2
