@@ -23,7 +23,7 @@ aws-c-mqtt 1.1.5
 aws-c-s3 1.5.3_1
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
-awscli 2.44.9
+awscli 2.44.10
 bash 5.3.20
 bdw-gc 8.2.12
 berkeley-db@5 5.3.28_1
@@ -118,7 +118,7 @@ harfbuzz 15.2.0
 hdrhistogram_c 0.12.1
 hicolor-icon-theme 0.18
 highway 1.4.0
-html2text 2.5.0
+html2text 2.5.1
 htop 3.5.3
 httrack 3.52.0
 hunspell 1.7.6
@@ -293,7 +293,7 @@ nmap 7.993
 node 26.15.1_3
 npth 1.8
 ntp 4.2.8p18
-numpy 2.5.5
+numpy 2.6.0
 nvm 0.42.0
 ocrmypdf 17.16.0
 oniguruma 6.9.10
@@ -404,7 +404,7 @@ rtmpdump 2.6_2
 rubberband 4.0.0
 s2n 1.7.17
 s3cmd 2.4.0_2
-sc-im 0.8.5_5
+sc-im 0.8.6
 sdl2-compat 2.32.76
 sdl3 3.4.22
 shared-mime-info 2.5.1
