@@ -168,7 +168,7 @@ libevent 2.1.13_1
 libffi 3.8.3
 libfido2 1.17.0_2
 libgcrypt 1.12.5
-libgit2 1.9.8
+libgit2 2.0.0
 libgpg-error 1.62
 libheif 1.23.7_1
 libheif-plugins 1.23.7_1
