@@ -1,0 +1,584 @@
+MAC AUDIO PLUG-IN PARITY REPORT
+================================
+
+Baseline: drift (3908 records)
+Candidate: ramanujan (1577 records)
+Matched: 2330
+Gaps: 1578
+Parity: 59.62%
+Candidate-only records: 1
+Version differences: 19
+Unresolved Live-only baseline records ignored: 2
+Historical shell-container records consolidated: 157
+Gaps by format: AAX: 422, AU: 440, VST: 293, VST3: 423
+
+MISSING FROM CANDIDATE
+----------------------
+Arturia  1 product / 4 records
+  − Chorus JUN-6  [AU, VST, VST3, AAX] ×4
+
+BBE Sound  4 products / 16 records
+  − Harmonic Maximizer  [AU, VST, VST3, AAX] ×4
+  − Loudness Maximizer  [AU, VST, VST3, AAX] ×4
+  − Mach 3 Bass  [AU, VST, VST3, AAX] ×4
+  − Sonic Maximizer  [AU, VST, VST3, AAX] ×4
+
+D16 Group Audio Software  1 product / 4 records
+  − Repeater  [AU, VST, VST3, AAX] ×4
+
+East West  3 products / 8 records
+  − EW Spaces II  [AU]
+  − Opus  [AU, VST, VST3, AAX] ×4
+  − QL Spaces  [AU, VST, AAX] ×3
+
+Eiosis  5 products / 8 records
+  − Eiosis AirEQ Premium  [AU]
+  − Eiosis AirEQ Premium 5.1  [AU]
+  − Eiosis E2Deesser  [AU, VST, VST3, AAX] ×4
+  − VM AirEQ Air  [AU]
+  − VM AirEQ Earth  [AU]
+
+Eventide  4 products / 13 records
+  − Blackhole  [AU, VST, VST3, AAX] ×4
+  − Blackhole (No MIDI)  [AU]
+  − DeBoom  [AU, VST, VST3, AAX] ×4
+  − Sheen Machine  [AU, VST, VST3, AAX] ×4
+
+Exponential Audio  1 product / 4 records
+  − Nimbus  [AU, VST, VST3, AAX] ×4
+
+Harrison Audio  23 products / 89 records
+  − Harrison_32Bus  [AU, VST, VST3, AAX] ×4
+  − Harrison 32Classic Channel Strip  [AU]
+  − Harrison_3DDelay  [AU, VST, VST3, AAX] ×4
+  − Harrison_BassFlow  [AU, VST, VST3, AAX] ×4
+  − Harrison_De-Esser  [AU, VST, VST3, AAX] ×4
+  − Harrison De-Noiser  [AU, VST, VST3, AAX] ×4
+  − Harrison_DrumFlow  [AU, VST, VST3, AAX] ×4
+  − Harrison_DynoMite  [AU, VST, VST3, AAX] ×4
+  − Harrison_FasTrack  [AU, VST, VST3, AAX] ×4
+  − Harrison_LegacyEQ  [AU, VST, VST3, AAX] ×4
+  − Harrison_LookaheadCompressor  [AU, VST, VST3, AAX] ×4
+  − Harrison_MasteringEQ  [AU, VST, VST3, AAX] ×4
+  − Harrison_MicroGlide  [AU, VST, VST3, AAX] ×4
+  − Harrison_MPCChannelStrip  [AU, VST, VST3, AAX] ×4
+  − Harrison_MPCCompressor  [AU, VST, VST3, AAX] ×4
+  − Harrison_MPCSpectralCompressor  [AU, VST, VST3, AAX] ×4
+  − Harrison_MultiBandCompressor  [AU, VST, VST3, AAX] ×4
+  − Harrison_SpectralGate  [AU, VST, VST3, AAX] ×4
+  − Harrison_StunningPhaser  [AU, VST, VST3, AAX] ×4
+  − Harrison Tape Saturator  [AU, VST, VST3, AAX] ×4
+  − Harrison_TremoloPanner  [AU, VST, VST3, AAX] ×4
+  − Harrison_VocalFlow  [AU, VST, VST3, AAX] ×4
+  − Harrison_VocalIntensityProcessor  [AU, VST, VST3, AAX] ×4
+
+Image-Line  1 product
+  − FL Studio  [AU]
+
+iZotope  171 products / 548 records
+  − Aurora  [AU, VST3, AAX] ×3
+  − FXEQ  [AU, VST3, AAX] ×3
+  − Insight 2  [AU, VST, VST3, AAX] ×4
+  − iZotope Trash 2  [AU]
+  − Nectar 3  [AU, VST, VST3, AAX] ×4
+  − Nectar 4  [AU, VST3, AAX] ×3
+  − Nectar 4 Auto-Level  [AU, VST3, AAX] ×3
+  − Nectar 4 Backer  [AU, VST3, AAX] ×3
+  − Nectar 4 Breath Control  [AU, VST3, AAX] ×3
+  − Nectar 4 Compressor  [AU, VST3, AAX] ×3
+  − Nectar 4 DeEsser  [AU, VST3, AAX] ×3
+  − Nectar 4 Delay  [AU, VST3, AAX] ×3
+  − Nectar 4 Dimension  [AU, VST3, AAX] ×3
+  − Nectar 4 Elements  [AU, VST3, AAX] ×3
+  − Nectar 4 Equalizer  [AU, VST3, AAX] ×3
+  − Nectar 4 Gate  [AU, VST3, AAX] ×3
+  − Nectar 4 Pitch  [AU, VST3, AAX] ×3
+  − Nectar 4 Reverb  [AU, VST3, AAX] ×3
+  − Nectar 4 Saturation  [AU, VST3, AAX] ×3
+  − Nectar 4 Voices  [AU, VST3, AAX] ×3
+  − Neoverb  [AU, VST, VST3, AAX] ×4
+  − Neutron 3  [AU, VST, VST3, AAX] ×4
+  − Neutron 3 Compressor  [AU, VST, VST3, AAX] ×4
+  − Neutron 3 Equalizer  [AU, VST, VST3, AAX] ×4
+  − Neutron 3 Exciter  [AU, VST, VST3, AAX] ×4
+  − Neutron 3 Gate  [AU, VST, VST3, AAX] ×4
+  − Neutron 3 Sculptor  [AU, VST, VST3, AAX] ×4
+  − Neutron 3 Transient Shaper  [AU, VST, VST3, AAX] ×4
+  − Neutron 3 Visual Mixer  [AU, VST, VST3, AAX] ×4
+  − Neutron 4  [AU, VST3, AAX] ×3
+  − Neutron 4 Compressor  [AU, VST3, AAX] ×3
+  − Neutron 4 Elements  [AU, VST3, AAX] ×3
+  − Neutron 4 Equalizer  [AU, VST3, AAX] ×3
+  − Neutron 4 Exciter  [AU, VST3, AAX] ×3
+  − Neutron 4 Gate  [AU, VST3, AAX] ×3
+  − Neutron 4 Sculptor  [AU, VST3, AAX] ×3
+  − Neutron 4 Transient Shaper  [AU, VST3, AAX] ×3
+  − Neutron 4 Unmask  [AU, VST3, AAX] ×3
+  − Neutron 4 Visual Mixer  [AU, VST3, AAX] ×3
+  − Neutron 5  [AU, VST3, AAX] ×3
+  − Neutron 5 Clipper  [AU, VST3, AAX] ×3
+  − Neutron 5 Compressor  [AU, VST3, AAX] ×3
+  − Neutron 5 Density  [AU, VST3, AAX] ×3
+  − Neutron 5 Elements  [AU, VST3, AAX] ×3
+  − Neutron 5 Equalizer  [AU, VST3, AAX] ×3
+  − Neutron 5 Exciter  [AU, VST3, AAX] ×3
+  − Neutron 5 Gate  [AU, VST3, AAX] ×3
+  − Neutron 5 Phase  [AU, VST3, AAX] ×3
+  − Neutron 5 Sculptor  [AU, VST3, AAX] ×3
+  − Neutron 5 Transient Shaper  [AU, VST3, AAX] ×3
+  − Neutron 5 Unmask  [AU, VST3, AAX] ×3
+  − Neutron 5 Visual Mixer  [AU, VST3, AAX] ×3
+  − Ozone 11  [AU, VST3, AAX] ×3
+  − Ozone 11 Clarity  [AU, VST3, AAX] ×3
+  − Ozone 11 Dynamic EQ  [AU, VST3, AAX] ×3
+  − Ozone 11 Dynamics  [AU, VST3, AAX] ×3
+  − Ozone 11 Elements  [AU, VST3, AAX] ×3
+  − Ozone 11 Equalizer  [AU, VST3, AAX] ×3
+  − Ozone 11 Exciter  [AU, VST3, AAX] ×3
+  − Ozone 11 Imager  [AU, VST3, AAX] ×3
+  − Ozone 11 Impact  [AU, VST3, AAX] ×3
+  − Ozone 11 Low End Focus  [AU, VST3, AAX] ×3
+  − Ozone 11 Master Rebalance  [AU, VST3, AAX] ×3
+  − Ozone 11 Match EQ  [AU, VST3, AAX] ×3
+  − Ozone 11 Maximizer  [AU, VST3, AAX] ×3
+  − Ozone 11 Spectral Shaper  [AU, VST3, AAX] ×3
+  − Ozone 11 Stabilizer  [AU, VST3, AAX] ×3
+  − Ozone 11 Vintage Compressor  [AU, VST3, AAX] ×3
+  − Ozone 11 Vintage EQ  [AU, VST3, AAX] ×3
+  − Ozone 11 Vintage Limiter  [AU, VST3, AAX] ×3
+  − Ozone 11 Vintage Tape  [AU, VST3, AAX] ×3
+  − Ozone 12  [AU, VST3, AAX] ×3
+  − Ozone 12 Bass Control  [AU, VST3, AAX] ×3
+  − Ozone 12 Clarity  [AU, VST3, AAX] ×3
+  − Ozone 12 Dynamic EQ  [AU, VST3, AAX] ×3
+  − Ozone 12 Dynamics  [AU, VST3, AAX] ×3
+  − Ozone 12 Elements  [AU, VST3, AAX] ×3
+  − Ozone 12 Equalizer  [AU, VST3, AAX] ×3
+  − Ozone 12 Exciter  [AU, VST3, AAX] ×3
+  − Ozone 12 Imager  [AU, VST3, AAX] ×3
+  − Ozone 12 Impact  [AU, VST3, AAX] ×3
+  − Ozone 12 Low End Focus  [AU, VST3, AAX] ×3
+  − Ozone 12 Master Rebalance  [AU, VST3, AAX] ×3
+  − Ozone 12 Match EQ  [AU, VST3, AAX] ×3
+  − Ozone 12 Maximizer  [AU, VST3, AAX] ×3
+  − Ozone 12 Spectral Shaper  [AU, VST3, AAX] ×3
+  − Ozone 12 Stabilizer  [AU, VST3, AAX] ×3
+  − Ozone 12 Stem EQ  [AU, VST3, AAX] ×3
+  − Ozone 12 Unlimiter  [AU, VST3, AAX] ×3
+  − Ozone 12 Vintage Compressor  [AU, VST3, AAX] ×3
+  − Ozone 12 Vintage EQ  [AU, VST3, AAX] ×3
+  − Ozone 12 Vintage Limiter  [AU, VST3, AAX] ×3
+  − Ozone 12 Vintage Tape  [AU, VST3, AAX] ×3
+  − Ozone 9  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Dynamic EQ  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Dynamics  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Equalizer  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Exciter  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Imager  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Low End Focus  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Master Rebalance  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Match EQ  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Maximizer  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Spectral Shaper  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Vintage Compressor  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Vintage EQ  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Vintage Limiter  [AU, VST, VST3, AAX] ×4
+  − Ozone 9 Vintage Tape  [AU, VST, VST3, AAX] ×4
+  − Ozone Imager 2  [AU, VST, VST3, AAX] ×4
+  − Plasma  [AU, VST3, AAX] ×3
+  − Relay  [AU, VST, VST3, AAX] ×4
+  − RX 11 Breath Control  [AU, VST3, AAX] ×3
+  − RX 11 Connect  [AU, VST3, AAX] ×3
+  − RX 11 De-click  [AU, VST3, AAX] ×3
+  − RX 11 De-clip  [AU, VST3, AAX] ×3
+  − RX 11 De-crackle  [AU, VST3, AAX] ×3
+  − RX 11 De-ess  [AU, VST3, AAX] ×3
+  − RX 11 De-hum  [AU, VST3, AAX] ×3
+  − RX 11 De-plosive  [AU, VST3, AAX] ×3
+  − RX 11 De-reverb  [AU, VST3, AAX] ×3
+  − RX 11 Dialogue Isolate  [AU, VST3, AAX] ×3
+  − RX 11 Guitar De-noise  [AU, VST3, AAX] ×3
+  − RX 11 Monitor  [AU, VST3, AAX] ×3
+  − RX 11 Mouth De-click  [AU, VST3, AAX] ×3
+  − RX 11 Music Rebalance  [AU, AAX] ×2
+  − RX 11 Repair Assistant  [AU, VST3, AAX] ×3
+  − RX 11 Spectral De-noise  [AU, VST3, AAX] ×3
+  − RX 11 Spectral Editor  [AU, VST3, AAX] ×3
+  − RX 11 Voice De-noise  [AU, VST3, AAX] ×3
+  − RX 12 Breath Control  [AU, VST3, AAX] ×3
+  − RX 12 Connect  [AU, VST3, AAX] ×3
+  − RX 12 De-bleed  [AU, VST3, AAX] ×3
+  − RX 12 De-click  [AU, VST3, AAX] ×3
+  − RX 12 De-clip  [AU, VST3, AAX] ×3
+  − RX 12 De-crackle  [AU, VST3, AAX] ×3
+  − RX 12 De-ess  [AU, VST3, AAX] ×3
+  − RX 12 De-hum  [AU, VST3, AAX] ×3
+  − RX 12 De-plosive  [AU, VST3, AAX] ×3
+  − RX 12 De-reverb  [AU, VST3, AAX] ×3
+  − RX 12 Dialogue Isolate  [AU, VST3, AAX] ×3
+  − RX 12 Guitar De-noise  [AU, VST3, AAX] ×3
+  − RX 12 Monitor  [AU, VST3, AAX] ×3
+  − RX 12 Mouth De-click  [AU, VST3, AAX] ×3
+  − RX 12 Music Rebalance  [AU, VST3, AAX] ×3
+  − RX 12 Repair Assistant  [AU, VST3, AAX] ×3
+  − RX 12 Spectral De-noise  [AU, VST3, AAX] ×3
+  − RX 12 Spectral Editor  [AU, VST3] ×2
+  − RX 12 Voice De-noise  [AU, VST3, AAX] ×3
+  − RX 8 Breath Control  [AU]
+  − RX 8 Connect  [AU, VST, VST3, AAX] ×4
+  − RX 8 De-click  [AU, VST, VST3, AAX] ×4
+  − RX 8 De-clip  [AU, VST, VST3, AAX] ×4
+  − RX 8 De-crackle  [AU, VST, VST3, AAX] ×4
+  − RX 8 De-ess  [AU, VST, VST3, AAX] ×4
+  − RX 8 De-hum  [AU, VST, VST3, AAX] ×4
+  − RX 8 De-plosive  [AU, VST, VST3, AAX] ×4
+  − RX 8 De-reverb  [AU, VST, VST3, AAX] ×4
+  − RX 8 Guitar De-noise  [AU, VST, VST3, AAX] ×4
+  − RX 8 Monitor  [AU, VST, VST3, AAX] ×4
+  − RX 8 Mouth De-click  [AU, VST, VST3, AAX] ×4
+  − RX 8 Music Rebalance  [AU, AAX] ×2
+  − RX 8 Spectral De-noise  [AU, VST, VST3, AAX] ×4
+  − RX 8 Voice De-noise  [AU, VST, VST3, AAX] ×4
+  − Stutter Edit 2  [AU]
+  − Tonal Balance Control 2  [AU, VST, VST3, AAX] ×4
+  − Tonal Balance Control 3  [AU, VST3, AAX] ×3
+  − Trash  [AU, VST3, AAX] ×3
+  − VEA  [AU, VST3, AAX] ×3
+  − Velvet  [AU, VST3, AAX] ×3
+  − Vocal Doubler  [AU, VST, VST3, AAX] ×4
+  − VocalSynth 2  [AU, VST, VST3, AAX] ×4
+
+iZotope, Inc.  3 products
+  − iZotope Trash 2  [VST3]
+  − RX 8 Breath Control  [VST3]
+  − Stutter Edit 2  [VST3]
+
+Kilohearts  39 products / 156 records
+  − Disperser  [AU, VST, VST3, AAX] ×4
+  − Faturator  [AU, VST, VST3, AAX] ×4
+  − kHs 3-Band EQ  [AU, VST, VST3, AAX] ×4
+  − kHs Bitcrush  [AU, VST, VST3, AAX] ×4
+  − kHs Channel Mixer  [AU, VST, VST3, AAX] ×4
+  − kHs Chorus  [AU, VST, VST3, AAX] ×4
+  − kHs Clipper  [AU, VST, VST3, AAX] ×4
+  − kHs Comb Filter  [AU, VST, VST3, AAX] ×4
+  − kHs Compactor  [AU, VST, VST3, AAX] ×4
+  − kHs Compressor  [AU, VST, VST3, AAX] ×4
+  − kHs Delay  [AU, VST, VST3, AAX] ×4
+  − kHs Distortion  [AU, VST, VST3, AAX] ×4
+  − kHs Dual Delay  [AU, VST, VST3, AAX] ×4
+  − kHs Dynamics  [AU, VST, VST3, AAX] ×4
+  − kHs Ensemble  [AU, VST, VST3, AAX] ×4
+  − kHs Filter  [AU, VST, VST3, AAX] ×4
+  − kHs Flanger  [AU, VST, VST3, AAX] ×4
+  − kHs Formant Filter  [AU, VST, VST3, AAX] ×4
+  − kHs Frequency Shifter  [AU, VST, VST3, AAX] ×4
+  − kHs Gain  [AU, VST, VST3, AAX] ×4
+  − kHs Gate  [AU, VST, VST3, AAX] ×4
+  − kHs Haas  [AU, VST, VST3, AAX] ×4
+  − kHs Ladder Filter  [AU, VST, VST3, AAX] ×4
+  − kHs Limiter  [AU, VST, VST3, AAX] ×4
+  − kHs Nonlinear Filter  [AU, VST, VST3, AAX] ×4
+  − kHs Phase Distortion  [AU, VST, VST3, AAX] ×4
+  − kHs Phaser  [AU, VST, VST3, AAX] ×4
+  − kHs Pitch Shifter  [AU, VST, VST3, AAX] ×4
+  − kHs Resonator  [AU, VST, VST3, AAX] ×4
+  − kHs Reverb  [AU, VST, VST3, AAX] ×4
+  − kHs Reverser  [AU, VST, VST3, AAX] ×4
+  − kHs Ring Mod  [AU, VST, VST3, AAX] ×4
+  − kHs Shaper  [AU, VST, VST3, AAX] ×4
+  − kHs Stereo  [AU, VST, VST3, AAX] ×4
+  − kHs Tape Stop  [AU, VST, VST3, AAX] ×4
+  − kHs Trance Gate  [AU, VST, VST3, AAX] ×4
+  − kHs Transient Shaper  [AU, VST, VST3, AAX] ×4
+  − Multipass  [AU, VST, VST3, AAX] ×4
+  − Snap Heap  [AU, VST, VST3, AAX] ×4
+
+LiquidSonics  1 product / 4 records
+  − Lustrous Plates  [AU, VST, VST3, AAX] ×4
+
+Native Instruments  38 products / 112 records
+  − Absynth 5  [AU, VST, AAX] ×3
+  − Absynth 5 MFX  [AU]
+  − Absynth 6  [AU, VST3, AAX] ×3
+  − Absynth 6 FX  [AU, VST3, AAX] ×3
+  − Battery 4  [AU, VST, VST3, AAX] ×4
+  − Bite  [AU, VST, VST3, AAX] ×4
+  − Choral  [AU, VST, VST3, AAX] ×4
+  − Dirt  [AU, VST, VST3, AAX] ×4
+  − Driver  [AU, VST, VST3, AAX] ×4
+  − Flair  [AU, VST, VST3, AAX] ×4
+  − Freak  [AU, VST, VST3, AAX] ×4
+  − Guitar Rig 5 FX  [AU]
+  − Guitar Rig 5 MFX  [AU]
+  − Guitar Rig 6  [VST, VST3, AAX] ×3
+  − Guitar Rig 6 FX  [AU]
+  − Guitar Rig 6 MFX  [AU]
+  − Guitar Rig 7  [VST3, AAX] ×2
+  − Guitar Rig 7 FX  [AU]
+  − Guitar Rig 7 MFX  [AU]
+  − Kolor  [AU, VST, VST3, AAX] ×4
+  − Komplete Kontrol  [AU, VST3, AAX] ×3
+  − Kontakt  [AU, VST, VST3, AAX] ×4
+  − Kontakt 7  [AU, VST3, AAX] ×3
+  − Kontakt 8  [AU, VST3, AAX] ×3
+  − Massive X  [AU, VST, VST3, AAX] ×4
+  − Phasis  [AU, VST, VST3, AAX] ×4
+  − Raum  [AU, VST, VST3, AAX] ×4
+  − Reaktor 6  [AU, VST, VST3, AAX] ×4
+  − Reaktor 6 FX  [VST]
+  − Reaktor 6 MFX  [AU]
+  − Reaktor 6 MIDIFX  [AU]
+  − Replika XT  [AU, VST, VST3, AAX] ×4
+  − Solid Bus Comp  [AU, VST, VST3, AAX] ×4
+  − Solid Dynamics  [AU, VST, VST3, AAX] ×4
+  − Solid EQ  [AU, VST, VST3, AAX] ×4
+  − Supercharger GT  [AU, VST, VST3, AAX] ×4
+  − SuperStarSaw  [AU, VST3, AAX] ×3
+  − Transient Master  [AU, VST, VST3, AAX] ×4
+
+Overloud  1 product / 4 records
+  − TH-U Slate  [AU, VST, VST3, AAX] ×4
+
+Plugin Alliance  5 products / 20 records
+  − bx_console AMEK 200  [AU, VST, VST3, AAX] ×4
+  − bx_enhancer  [AU, VST, VST3, AAX] ×4
+  − bx_glue  [AU, VST, VST3, AAX] ×4
+  − bx_masterdesk Pro  [AU, VST, VST3, AAX] ×4
+  − bx_XL V3  [AU, VST, VST3, AAX] ×4
+
+Sampleson  7 products / 14 records
+  − MetaPiano  [AU, VST3] ×2
+  − OverHeat  [AU, VST3] ×2
+  − Rand  [AU, VST] ×2
+  − SandStorm  [AU, VST3] ×2
+  − SkyWaves  [AU, VST3] ×2
+  − Tactile  [AU, VST3] ×2
+  − Tronic  [AU, VST3] ×2
+
+Sixth Sample  1 product / 2 records
+  − Deelay  [AU, VST3] ×2
+
+Slate Digital  59 products / 229 records
+  − Bus Clipper  [AU, VST, VST3, AAX] ×4
+  − FG-X 2  [AU, VST, VST3, AAX] ×4
+  − Fresh Air  [AU, VST, VST3, AAX] ×4
+  − Heatwave  [AU, VST, VST3, AAX] ×4
+  − Inf Bass  [AU, VST, VST3, AAX] ×4
+  − Inf EQ  [AU, VST, VST3, AAX] ×4
+  − Inf Horizon  [AU, VST, VST3, AAX] ×4
+  − MetaPitch  [AU, VST, VST3, AAX] ×4
+  − MetaTune  [AU, VST, VST3, AAX] ×4
+  − MO-TT  [AU, VST, VST3, AAX] ×4
+  − Murda Melodies  [AU, VST, VST3, AAX] ×4
+  − Rotary SD-147  [AU, VST, VST3, AAX] ×4
+  − Slate Digital FG-X  [AU, VST, AAX] ×3
+  − Stellar Echo SD-201  [AU, VST, VST3, AAX] ×4
+  − Storch Filter  [AU, VST, VST3, AAX] ×4
+  − Submerge  [AU, VST, VST3, AAX] ×4
+  − VBC FG-Grey  [AU, VST, VST3, AAX] ×4
+  − VBC FG-MU  [AU, VST, VST3, AAX] ×4
+  − VBC FG-Red  [AU, VST, VST3, AAX] ×4
+  − VBC Rack  [AU, VST, VST3, AAX] ×4
+  − VerbSuite Classics  [AU, VST, VST3, AAX] ×4
+  − Virtual Microphone System  [AU, VST, VST3, AAX] ×4
+  − Virtual Mix Rack  [AU, VST, VST3, AAX] ×4
+  − Virtual Tape Machines  [AU, VST, VST3, AAX] ×4
+  − VM AirEQ Air  [VST3]
+  − VM AirEQ Earth  [VST3]
+  − VM CS-EQ  [AU, VST, VST3, AAX] ×4
+  − VM CS-Lift  [AU, VST, VST3, AAX] ×4
+  − VM Custom D Chorus  [AU, VST, VST3, AAX] ×4
+  − VM Custom Opto  [AU, VST, VST3, AAX] ×4
+  − VM FG-116  [AU, VST, VST3, AAX] ×4
+  − VM FG-116 Modern  [AU, VST, VST3, AAX] ×4
+  − VM FG-116 Vintage  [AU, VST, VST3, AAX] ×4
+  − VM FG-2A  [AU, VST, VST3, AAX] ×4
+  − VM FG-36A  [AU, VST, VST3, AAX] ×4
+  − VM FG-401  [AU, VST, VST3, AAX] ×4
+  − VM FG-73  [AU, VST, VST3, AAX] ×4
+  − VM FG-76  [AU, VST, VST3, AAX] ×4
+  − VM FG-A  [AU, VST, VST3, AAX] ×4
+  − VM FG-Bomber  [AU, VST, VST3, AAX] ×4
+  − VM FG-DS 902  [AU, VST, VST3, AAX] ×4
+  − VM FG-Dynamics  [AU, VST, VST3, AAX] ×4
+  − VM FG-N  [AU, VST, VST3, AAX] ×4
+  − VM FG-S  [AU, VST, VST3, AAX] ×4
+  − VM FG-Stress  [AU, VST, VST3, AAX] ×4
+  − VM Gate Classic  [AU, VST, VST3, AAX] ×4
+  − VM Gate Drums  [AU, VST, VST3, AAX] ×4
+  − VM Hollywood  [AU, VST, VST3, AAX] ×4
+  − VM London  [AU, VST, VST3, AAX] ×4
+  − VM New York  [AU, VST, VST3, AAX] ×4
+  − VM Revival  [AU, VST, VST3, AAX] ×4
+  − VM SD-3A  [AU, VST, VST3, AAX] ×4
+  − VM SD-D Chorus  [AU, VST, VST3, AAX] ×4
+  − VM SD-PE1  [AU, VST, VST3, AAX] ×4
+  − VM The Monster  [AU, VST, VST3, AAX] ×4
+  − VM Transient Shaper  [AU, VST, VST3, AAX] ×4
+  − VM Trimmer  [AU, VST, VST3, AAX] ×4
+  − VM VCC Channel  [AU, VST, VST3, AAX] ×4
+  − VM VCC MixBuss  [AU, VST, VST3, AAX] ×4
+
+sonible  24 products / 92 records
+  − learncomp  [AU, VST, VST3, AAX] ×4
+  − learneq  [AU, VST, VST3, AAX] ×4
+  − learnlimit  [AU, VST, VST3, AAX] ×4
+  − learnreverb  [AU, VST, VST3, AAX] ×4
+  − learnunmask  [AU, VST, VST3, AAX] ×4
+  − primeVocal  [AU, VST3] ×2
+  − pufferfish  [AU, VST, VST3, AAX] ×4
+  − purecomp  [AU, VST, VST3, AAX] ×4
+  − puredeess  [AU, VST, VST3, AAX] ×4
+  − pureeq  [AU, VST, VST3, AAX] ×4
+  − purelevel  [AU, VST, VST3, AAX] ×4
+  − purelimit  [AU, VST, VST3, AAX] ×4
+  − puresmooth  [AU, VST3, AAX] ×3
+  − pureunmask  [AU, VST, VST3, AAX] ×4
+  − pureverb  [AU, VST, VST3, AAX] ×4
+  − smartchain  [AU, VST3, AAX] ×3
+  − smartcomp3  [AU, VST, VST3, AAX] ×4
+  − smartdeess  [AU, VST, VST3, AAX] ×4
+  − smartEQ4  [AU, VST, VST3, AAX] ×4
+  − smartgate  [AU, VST, VST3, AAX] ×4
+  − smartlimit  [AU, VST, VST3, AAX] ×4
+  − smartreverb2  [AU, VST, VST3, AAX] ×4
+  − truebalance  [AU, VST, VST3, AAX] ×4
+  − truelevel  [AU, VST, VST3, AAX] ×4
+
+Sonic Academy  1 product / 4 records
+  − ANA2  [AU, VST, VST3, AAX] ×4
+
+Sonnox  1 product
+  − Soften  [AU]
+
+Soundtoys  1 product / 3 records
+  − LittleAlterBoy  [AU, VST, AAX] ×3
+
+Spectrasonics  4 products / 16 records
+  − FX-Omnisphere  [AU, VST, VST3, AAX] ×4
+  − Keyscape  [AU, VST, VST3, AAX] ×4
+  − Omnisphere  [AU, VST, VST3, AAX] ×4
+  − StylusRMX  [AU, VST, VST3, AAX] ×4
+
+SSL  46 products / 151 records
+  − SSL 360 Link  [AU]
+  − SSL 360 Link Bus Compressor  [AU, VST, VST3, AAX] ×4
+  − SSL 4K B  [AU, VST, VST3, AAX] ×4
+  − SSL 4K E  [AU, VST, VST3, AAX] ×4
+  − SSL 4K G  [AU, VST, VST3, AAX] ×4
+  − SSL Acoustifier  [AU, VST, VST3, AAX] ×4
+  − SSL autoBUS  [AU]
+  − SSL autoDYN  [AU]
+  − SSL autoEQ  [AU]
+  − SSL Blitzer  [AU]
+  − SSL DeEss  [AU]
+  − SSL Digicrush  [AU, VST, VST3, AAX] ×4
+  − SSL Fusion HF Compressor  [AU, VST, VST3, AAX] ×4
+  − SSL Fusion Stereo Image  [AU, VST, VST3, AAX] ×4
+  − SSL Fusion Transformer  [AU, VST, VST3, AAX] ×4
+  − SSL Fusion Vintage Drive  [AU, VST, VST3, AAX] ×4
+  − SSL Fusion Violet EQ  [AU, VST, VST3, AAX] ×4
+  − SSL G3 MultiBusComp  [AU, VST, VST3, AAX] ×4
+  − SSL GateVerb  [AU, VST, VST3, AAX] ×4
+  − SSL GuitarStrip  [AU, VST, VST3, AAX] ×4
+  − SSL LMC+  [AU, VST, VST3, AAX] ×4
+  − SSL Meter  [AU, VST, VST3, AAX] ×4
+  − SSL Meter Pro  [AU, VST, VST3, AAX] ×4
+  − SSL Module8  [AU, VST, VST3, AAX] ×4
+  − SSL Native Bus Compressor 2  [AU, VST, VST3, AAX] ×4
+  − SSL Native Bus Compressor v6  [AU, VST, VST3, AAX] ×4
+  − SSL Native Channel Strip 2  [AU, VST, VST3, AAX] ×4
+  − SSL Native Channelstrip v6  [AU, VST, VST3, AAX] ×4
+  − SSL Native Drumstrip v6  [AU]
+  − SSL Native FlexVerb  [AU, VST, VST3, AAX] ×4
+  − SSL Native Vocalstrip 2  [AU, VST, VST3, AAX] ×4
+  − SSL Native X-Comp v6  [AU]
+  − SSL Native X-Echo  [AU, VST, VST3, AAX] ×4
+  − SSL Native X-EQ 2  [AU, VST, VST3, AAX] ×4
+  − SSL Native X-Phase v6  [AU]
+  − SSL Native X-Saturator v6  [AU]
+  − SSL Native X-ValveComp v6  [AU]
+  − SSL PlateVerb  [AU, VST, VST3, AAX] ×4
+  − SSL Sourcerer  [AU, VST, VST3, AAX] ×4
+  − SSL SpringVerb  [AU, VST, VST3, AAX] ×4
+  − SSL SubGen  [AU, VST, VST3, AAX] ×4
+  − SSL X-Delay  [AU, VST, VST3, AAX] ×4
+  − SSL X-DynEQ  [AU, VST, VST3, AAX] ×4
+  − SSL X-Gate  [AU, VST, VST3, AAX] ×4
+  − SSL X-Limit  [AU, VST, VST3, AAX] ×4
+  − SSL X-Orcism 2  [AU, VST, VST3, AAX] ×4
+
+Stereo Tool  1 product
+  − stereo_tool  [VST]
+
+Sugar Bytes  1 product / 3 records
+  − Aparillo  [AU, VST, AAX] ×3
+
+Valhalla DSP  2 products
+  − ValhallaFreqEcho  [AU]
+  − ValhallaSpaceModulator  [AU]
+
+Valhalla DSP, LLC  2 products
+  − ValhallaFreqEcho  [VST3]
+  − ValhallaSpaceModulator  [VST3]
+
+Waves  1 product
+  − WaveShell container  [VST]
+
+Unknown manufacturer  28 products / 63 records
+  − Absynth 5 FX  [VST]
+  − Absynth 5 FX Surround  [VST]
+  − Absynth 5 Stereo  [VST]
+  − Blitzer  [VST, VST3, AAX] ×3
+  − Eiosis AirEQ  [VST, VST3, AAX] ×3
+  − Eiosis AirEQ 5.1  [VST, VST3, AAX] ×3
+  − FL Studio VSTi  [VST]
+  − Guitar Rig 5  [VST, AAX] ×2
+  − Harrison 32Classic  [VST, VST3, AAX] ×3
+  − iZotope Trash 2  [VST, AAX] ×2
+  − RX 8 Breath Control  [VST, AAX] ×2
+  − Sonnox Soften  [VST3, AAX] ×2
+  − Spaces  [VST, VST3, AAX] ×3
+  − SSL 360 Link Channel Strip  [VST, VST3, AAX] ×3
+  − SSL DeEssentials DeEss  [VST, VST3, AAX] ×3
+  − SSL Native Drumstrip  [VST, VST3, AAX] ×3
+  − SSL Native X-Comp  [VST, VST3, AAX] ×3
+  − SSL Native X-Phase  [VST, VST3, AAX] ×3
+  − SSL Native X-Saturator  [VST, VST3, AAX] ×3
+  − SSL Native X-ValveComp  [VST, VST3, AAX] ×3
+  − SSL S-BusComp  [VST3, AAX] ×2
+  − SSL S-Dynamics  [VST3, AAX] ×2
+  − SSL S-EQ  [VST3, AAX] ×2
+  − Stutter Edit 2  [AAX]
+  − ValhallaFreqEcho  [VST, AAX] ×2
+  − ValhallaSpaceModulator  [VST, AAX] ×2
+  − VM AirEQ Air  [VST, AAX] ×2
+  − VM AirEQ Earth  [VST, AAX] ×2
+
+VERSION DIFFERENCES
+-------------------
+- MiniMeters [AU]: 1.0.30 -> 1.0.22
+- MiniMeters [VST3]: 1.0.30 -> 1.0.22
+- MiniMeters - Audio-Server [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Audio-Server [VST3]: 1.0.30 -> 1.0.22
+- MiniMeters - Loudness [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Loudness [VST3]: 1.0.30 -> 1.0.22
+- MiniMeters - Oscilloscope [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Oscilloscope [VST3]: 1.0.30 -> 1.0.22
+- MiniMetersServer [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Spectrogram [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Spectrogram [VST3]: 1.0.30 -> 1.0.22
+- MiniMeters - Spectrum [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Spectrum [VST3]: 1.0.30 -> 1.0.22
+- MiniMeters - Stereometer [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Stereometer [VST3]: 1.0.30 -> 1.0.22
+- MiniMeters - VU [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - VU [VST3]: 1.0.30 -> 1.0.22
+- MiniMeters - Waveform [AU]: 1.0.30 -> 1.0.22
+- MiniMeters - Waveform [VST3]: 1.0.30 -> 1.0.22
+
+CANDIDATE-ONLY RECORDS
+----------------------
+Apple  1 product
+  + AUAudioMix  [AU]

@@ -1,0 +1,6 @@
+.venv/
+auth-state.json
+*.har
+*control*.json
+*.jsonl
+*.log
