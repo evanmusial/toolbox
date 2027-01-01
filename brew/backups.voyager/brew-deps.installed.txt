@@ -1,0 +1,476 @@
+a52dec: 
+abseil: 
+ada-url: fmt icu4c@79 simdutf
+adns: 
+adwaita-icon-theme: brotli cairo fontconfig freetype fribidi gdk-pixbuf gettext giflib glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libdatrie libpng librsvg libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo pango pcre2 pixman webp xorgproto xz zstd
+airspy: libusb
+airspyhf: libusb
+aom: libvmaf
+aria2: c-ares ca-certificates gettext json-c libssh2 libunistring openssl@4 readline sqlite
+aribb24: libpng
+assimp: 
+at-spi2-core: dbus gettext glib json-c libunistring libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxtst pcre2 xorgproto
+augeas: readline
+autoconf: m4
+aws-c-auth: aws-c-cal aws-c-common aws-c-compression aws-c-http aws-c-io aws-c-sdkutils ca-certificates openssl@4 s2n
+aws-c-cal: aws-c-common ca-certificates openssl@4
+aws-c-common: 
+aws-c-compression: aws-c-common
+aws-c-event-stream: aws-c-cal aws-c-common aws-c-io aws-checksums ca-certificates openssl@4 s2n
+aws-c-http: aws-c-cal aws-c-common aws-c-compression aws-c-io ca-certificates openssl@4 s2n
+aws-c-io: aws-c-cal aws-c-common ca-certificates openssl@4 s2n
+aws-c-mqtt: aws-c-cal aws-c-common aws-c-compression aws-c-http aws-c-io ca-certificates openssl@4 s2n
+aws-c-s3: aws-c-auth aws-c-cal aws-c-common aws-c-compression aws-c-http aws-c-io aws-c-sdkutils aws-checksums ca-certificates openssl@4 s2n
+aws-c-sdkutils: aws-c-common
+aws-checksums: aws-c-common
+awscli: aws-c-auth aws-c-cal aws-c-common aws-c-compression aws-c-event-stream aws-c-http aws-c-io aws-c-mqtt aws-c-s3 aws-c-sdkutils aws-checksums ca-certificates lz4 mpdecimal openssl@4 python@3.15 readline s2n sqlite xz zstd
+bash: gettext json-c libunistring ncurses readline
+bdw-gc: 
+berkeley-db@5: 
+boost: icu4c@79 lz4 xz zstd
+boost-build: 
+brotli: 
+bwfmetaedit: 
+c-ares: 
+ca-certificates: 
+cairo: brotli fontconfig freetype gettext glib json-c libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lzo pcre2 pixman xorgproto
+capstone: gettext json-c libunistring
+certbot: augeas ca-certificates certifi cffi cryptography libyaml lz4 mpdecimal openssl@4 pycparser pydantic python@3.15 readline sqlite xz zstd
+certifi: ca-certificates
+cffi: pycparser
+chrony: ca-certificates gettext gmp gnutls json-c libidn2 libtasn1 libunistring nettle p11-kit
+cjson: 
+claude-code: 
+cmake: 
+cmocka: 
+codec2: 
+codex: 
+colima: lima
+coreutils: ca-certificates gmp openssl@4
+cpio: 
+cpu_features: 
+cpufetch: 
+crc32c: 
+cryptography: ca-certificates cffi openssl@4 pycparser
+cunit: 
+curl: brotli ca-certificates libnghttp2 libnghttp3 libngtcp2 libpsl libssh2 lz4 openssl@4 xz zstd
+cyrus-sasl: ca-certificates krb5 openssl@4
+dav1d: 
+dbus: 
+dialog: 
+docbook: 
+docbook-xsl: docbook
+docker: 
+docker-completion: 
+docker-compose: 
+docker-desktop: 
+dotnet: brotli ca-certificates icu4c@79 lz4 openssl@4 xz zstd
+double-conversion: 
+dtc: libyaml
+duktape: 
+exempi: 
+exiftool: brotli xz
+eye-d3: ca-certificates lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+faac: 
+faad2: faac
+ffmpeg: ca-certificates dav1d lame libvmaf libvpx mpg123 openssl@4 opus sdl2-compat sdl3 svt-av1 x264 x265 xz
+fftw: libomp
+findutils: 
+flac: libogg
+fmt: 
+fontconfig: brotli freetype gettext json-c libpng libunistring
+freetype: brotli libpng
+frei0r: 
+fribidi: 
+gawk: gettext gmp json-c libunistring mpfr readline
+gcc: gmp isl libmpc lz4 mpfr xz zstd
+gdbm: 
+gdk-pixbuf: gettext giflib glib jpeg-turbo json-c libpng libtiff libunistring lz4 pcre2 webp xz zstd
+gengetopt: 
+gettext: json-c libunistring
+gh: 
+ghostscript: brotli cairo fontconfig freetype fribidi gettext giflib glib graphite2 harfbuzz icu4c@79 jbig2dec jpeg-turbo json-c leptonica libarchive libb2 libdatrie libidn libpng libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo openjpeg pango pcre2 pixman tesseract webp xorgproto xz zstd
+giflib: 
+git: gettext json-c libunistring pcre2
+git-lfs: 
+glfw: 
+glib: gettext json-c libunistring pcre2
+glib-networking: ca-certificates gettext glib gmp gnutls gsettings-desktop-schemas json-c libidn2 libtasn1 libunistring nettle p11-kit pcre2
+gmp: 
+gnu-getopt: 
+gnu-sed: 
+gnupg: ca-certificates gettext gmp gnutls json-c libassuan libgcrypt libgpg-error libidn2 libksba libtasn1 libunistring libusb nettle npth p11-kit pinentry readline
+gnutls: ca-certificates gettext gmp json-c libidn2 libtasn1 libunistring nettle p11-kit
+go: 
+gobject-introspection: brotli ca-certificates cairo fontconfig freetype gettext glib json-c libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo mpdecimal openssl@4 pcre2 pixman pkgconf python@3.15 readline sqlite xorgproto xz zstd
+google-analytics-opt-out: 
+google-authenticator-libpam: libpng qrencode
+gpac: brotli ca-certificates dav1d ffmpeg freetype giflib jpeg-turbo lame libnghttp2 libogg libpng libtiff libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext little-cms2 lz4 mpg123 openjpeg openssl@4 opus sdl2-compat sdl3 svt-av1 theora webp x264 x265 xorgproto xz zstd
+graphene: gettext glib json-c libunistring pcre2
+graphite2: 
+grep: pcre2
+gsettings-desktop-schemas: gettext glib json-c libunistring pcre2
+gstreamer: aom at-spi2-core brotli ca-certificates cairo dav1d dbus faac faad2 ffmpeg flac fontconfig freetype fribidi gdk-pixbuf gettext giflib glib glib-networking gmp gnutls gobject-introspection graphene graphite2 gsettings-desktop-schemas gtk+3 gtk4 harfbuzz hicolor-icon-theme icu4c@79 imath jpeg-turbo json-c json-glib lame libass libcuefile libdatrie libdeflate libepoxy libidn2 libnghttp2 libnice libogg libpng libpsl libreplaygain librsvg libshout libsndfile libsodium libsoup libtasn1 libthai libtiff libunibreak libunistring libusrsctp libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxrender libxtst little-cms2 lz4 lzo mpdecimal mpg123 musepack nettle opencore-amr openexr openjpeg openjph openssl@4 opus orc p11-kit pango pcre2 pixman pkgconf py3cairo pygobject3 python@3.15 readline rtmpdump sdl2-compat sdl3 speex sqlite srt srtp svt-av1 taglib theora utf8cpp webp x264 x265 xorgproto xz zstd
+gtk+3: at-spi2-core brotli cairo dbus fontconfig freetype fribidi gdk-pixbuf gettext giflib glib graphite2 gsettings-desktop-schemas harfbuzz hicolor-icon-theme icu4c@79 jpeg-turbo json-c libdatrie libepoxy libpng libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxrender libxtst lz4 lzo pango pcre2 pixman webp xorgproto xz zstd
+gtk-vnc: at-spi2-core brotli ca-certificates cairo dbus fontconfig freetype fribidi gdk-pixbuf gettext giflib glib gmp gnutls graphite2 gsettings-desktop-schemas gtk+3 harfbuzz hicolor-icon-theme icu4c@79 jpeg-turbo json-c libdatrie libepoxy libidn2 libpng libtasn1 libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxrender libxtst lz4 lzo nettle p11-kit pango pcre2 pixman webp xorgproto xz zstd
+gtk4: brotli cairo fontconfig freetype fribidi gdk-pixbuf gettext giflib glib graphene graphite2 harfbuzz hicolor-icon-theme icu4c@79 jpeg-turbo json-c libdatrie libepoxy libpng librsvg libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo pango pcre2 pixman webp xorgproto xz zstd
+gtksourceview4: at-spi2-core brotli cairo dbus fontconfig freetype fribidi gdk-pixbuf gettext giflib glib graphite2 gsettings-desktop-schemas gtk+3 harfbuzz hicolor-icon-theme icu4c@79 jpeg-turbo json-c libdatrie libepoxy libpng libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxrender libxtst lz4 lzo pango pcre2 pixman webp xorgproto xz zstd
+guile: bdw-gc gmp libtool libunistring m4 pkgconf readline
+gumbo-parser: 
+hackrf: fftw libomp libusb
+harfbuzz: brotli cairo fontconfig freetype gettext glib graphite2 icu4c@79 json-c libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lzo pcre2 pixman xorgproto
+hdrhistogram_c: 
+hicolor-icon-theme: 
+highway: 
+html2text: 
+htop: ncurses
+httrack: ca-certificates openssl@4
+hunspell: gettext json-c libunistring readline
+hwloc: 
+icu4c@79: 
+id3lib: 
+id3v2: id3lib
+imagemagick: aom brotli freetype giflib jpeg-turbo libde265 libheif libpng libtiff libtool libvmaf little-cms2 lz4 m4 webp x265 xz zstd
+imath: 
+img2pdf: aom brotli ca-certificates cairo dav1d fontconfig freetype fribidi gettext giflib glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libavif libimagequant libpng libraqm libtiff libunistring libvmaf libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo mpdecimal openjpeg openssl@4 pcre2 pillow pixman python@3.15 qpdf readline sqlite webp xorgproto xz zstd
+imlib2: brotli freetype giflib jpeg-turbo libpng libtiff libx11 libxau libxcb libxdmcp libxext lz4 webp xorgproto xz zstd
+iperf3: ca-certificates openssl@4
+isl: gmp
+jansson: 
+jasper: jpeg-turbo
+jbig2dec: 
+jbig2enc: giflib jpeg-turbo leptonica libpng libtiff little-cms2 lz4 openjpeg webp xz zstd
+jemalloc: 
+jpeg: 
+jpeg-turbo: 
+jpeg-xl: brotli giflib highway imath jpeg-turbo libdeflate libpng libtiff little-cms2 lz4 openexr openjph webp xz zstd
+jq: oniguruma
+json-c: 
+json-glib: gettext glib json-c libunistring pcre2
+jsoncpp: 
+krb5: ca-certificates openssl@4
+lame: mpg123
+leptonica: giflib jpeg-turbo libpng libtiff little-cms2 lz4 openjpeg webp xz zstd
+libarchive: libb2 lz4 xz zstd
+libass: brotli cairo fontconfig freetype fribidi gettext glib graphite2 harfbuzz icu4c@79 json-c libpng libunibreak libunistring libx11 libxau libxcb libxdmcp libxext libxrender lzo pcre2 pixman xorgproto
+libassuan: gettext json-c libgpg-error libunistring
+libavif: aom dav1d jpeg-turbo libpng libvmaf
+libb2: 
+libbladerf: libusb ncurses
+libbluray: brotli fontconfig freetype gettext json-c libpng libudfread libunistring
+libcaca: brotli freetype giflib imlib2 jpeg-turbo libpng libtiff libx11 libxau libxcb libxdmcp libxext lz4 webp xorgproto xz zstd
+libcbor: 
+libcuefile: 
+libdatrie: 
+libde265: 
+libdeflate: 
+libebml: 
+libepoxy: 
+libev: 
+libevent: ca-certificates openssl@4
+libffi: 
+libfido2: ca-certificates libcbor openssl@4
+libgcrypt: gettext json-c libgpg-error libunistring
+libgit2: ca-certificates libssh2 llhttp openssl@4
+libgpg-error: gettext json-c libunistring
+libheif: aom giflib jpeg-turbo libde265 libpng libtiff libvmaf lz4 webp x265 xz zstd
+libheif-plugins: aom ca-certificates dav1d ffmpeg giflib jpeg-turbo lame libde265 libheif libpng libtiff libvmaf libvpx little-cms2 lz4 mpg123 openjpeg openjph openssl@4 opus rav1e sdl2-compat sdl3 svt-av1 webp x264 x265 xz zstd
+libice: xorgproto
+libidn: 
+libidn2: gettext json-c libunistring
+libimagequant: 
+libiscsi: cunit
+libksba: gettext json-c libgpg-error libunistring
+liblinear: 
+liblqr: gettext glib json-c libunistring pcre2
+libmagic: 
+libmatroska: libebml
+libmediainfo: brotli gettext glib json-c libmms libunistring libzen pcre2
+libmetalink: 
+libmicrohttpd: ca-certificates gettext gmp gnutls json-c libidn2 libtasn1 libunistring nettle p11-kit
+libmms: gettext glib json-c libunistring pcre2
+libmng: giflib jpeg-turbo libpng libtiff little-cms2 lz4 webp xz zstd
+libmpc: gmp mpfr
+libnghttp2: 
+libnghttp3: 
+libngtcp2: ca-certificates openssl@4
+libnice: ca-certificates gettext glib gmp gnutls json-c libidn2 libtasn1 libunistring nettle p11-kit pcre2
+libogg: 
+libomp: 
+libosinfo: ca-certificates gettext glib glib-networking gmp gnutls gsettings-desktop-schemas json-c libidn2 libnghttp2 libpsl libsoup libtasn1 libunistring lz4 nettle osinfo-db p11-kit pcre2 readline sqlite usb.ids xz zstd
+libpng: 
+libproxy: duktape gettext glib json-c libunistring pcre2
+libpsl: 
+libpthread-stubs: 
+libraqm: brotli cairo fontconfig freetype fribidi gettext glib graphite2 harfbuzz icu4c@79 json-c libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lzo pcre2 pixman xorgproto
+libraw: giflib jpeg-turbo libomp libpng libtiff little-cms2 lz4 webp xz zstd
+libreplaygain: 
+librist: ca-certificates cjson gettext gmp gnutls json-c libidn2 libmicrohttpd libtasn1 libunistring lz4 nettle p11-kit
+librsvg: brotli cairo fontconfig freetype fribidi gdk-pixbuf gettext giflib glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libdatrie libpng libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo pango pcre2 pixman webp xorgproto xz zstd
+librtlsdr: libusb
+libsamplerate: 
+libshout: ca-certificates libogg libvorbis openssl@4 speex theora
+libslirp: gettext glib json-c libunistring pcre2
+libsm: libice xorgproto
+libsndfile: flac lame libogg libvorbis mpg123 opus
+libsodium: 
+libsoup: ca-certificates gettext glib glib-networking gmp gnutls gsettings-desktop-schemas json-c libidn2 libnghttp2 libpsl libtasn1 libunistring lz4 nettle p11-kit pcre2 readline sqlite xz zstd
+libsoxr: 
+libssh: ca-certificates openssl@4
+libssh2: ca-certificates openssl@4
+libtasn1: 
+libthai: libdatrie
+libtiff: giflib jpeg-turbo libpng lz4 webp xz zstd
+libtommath: 
+libtool: m4
+libudfread: 
+libunibreak: 
+libunistring: 
+libusb: 
+libusrsctp: 
+libuv: 
+libvidstab: 
+libvirt: ca-certificates cunit cyrus-sasl gettext glib gmp gnutls json-c krb5 libidn2 libiscsi libssh2 libtasn1 libunistring nettle openssl@4 p11-kit pcre2 readline
+libvirt-glib: ca-certificates cunit cyrus-sasl gettext glib gmp gnutls json-c krb5 libidn2 libiscsi libssh2 libtasn1 libunistring libvirt nettle openssl@4 p11-kit pcre2 readline
+libvirt-python: ca-certificates cunit cyrus-sasl gettext glib gmp gnutls json-c krb5 libidn2 libiscsi libssh2 libtasn1 libunistring libvirt nettle openssl@4 p11-kit pcre2 readline
+libvmaf: 
+libvorbis: libogg
+libvpx: 
+libx11: libxau libxcb libxdmcp xorgproto
+libxau: xorgproto
+libxcb: libxau libxdmcp xorgproto
+libxdmcp: xorgproto
+libxext: libx11 libxau libxcb libxdmcp xorgproto
+libxfixes: libx11 libxau libxcb libxdmcp xorgproto
+libxft: brotli fontconfig freetype gettext json-c libpng libunistring libx11 libxau libxcb libxdmcp libxrender xorgproto
+libxi: libx11 libxau libxcb libxdmcp libxext libxfixes xorgproto
+libxls: 
+libxlsxwriter: 
+libxml2: readline
+libxmp: 
+libxmu: libice libsm libx11 libxau libxcb libxdmcp libxext libxt xorgproto
+libxp: libx11 libxau libxcb libxdmcp libxext xorgproto
+libxrender: libx11 libxau libxcb libxdmcp xorgproto
+libxt: libice libsm libx11 libxau libxcb libxdmcp xorgproto
+libxtst: libx11 libxau libxcb libxdmcp libxext libxfixes libxi xorgproto
+libyaml: 
+libzen: 
+libzip: lz4 xz zstd
+lima: 
+litehtml: gumbo-parser
+little-cms2: giflib jpeg-turbo libpng libtiff lz4 webp xz zstd
+llhttp: 
+llvm: lz4 xz z3 zstd
+logrotate: popt
+lolcat: ca-certificates libyaml openssl@4 ruby
+lua: 
+lz4: 
+lzlib: 
+lzo: 
+m4: 
+mad: 
+mbedtls: 
+md4c: 
+media-info: brotli gettext glib json-c libmediainfo libmms libunistring libzen pcre2
+merve: icu4c@79 simdutf
+mkvdts2ac3: boost brotli ca-certificates cairo dav1d dbus double-conversion ffmpeg flac fmt fontconfig freetype gettext glib gmp graphite2 harfbuzz icu4c@79 jpeg-turbo json-c lame libb2 libebml libmatroska libogg libpng libunistring libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c mkvtoolnix mpg123 openssl@4 opus pcre2 pixman pugixml qtbase sdl2-compat sdl3 svt-av1 x264 x265 xorgproto xz zstd
+mkvtomp4: boost brotli ca-certificates cairo dav1d dbus double-conversion ffmpeg flac fmt fontconfig freetype gettext giflib glib gmp gpac graphite2 harfbuzz icu4c@79 jpeg-turbo json-c lame libb2 libebml libmatroska libnghttp2 libogg libpng libtiff libunistring libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo md4c mkvtoolnix mpdecimal mpg123 openjpeg openssl@4 opus pcre2 pixman pugixml python@3.15 qtbase readline sdl2-compat sdl3 sqlite svt-av1 theora webp x264 x265 xorgproto xz zstd
+mkvtoolnix: boost brotli ca-certificates cairo dbus double-conversion flac fmt fontconfig freetype gettext glib gmp graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libebml libmatroska libogg libpng libunistring libvorbis libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman pugixml qtbase xorgproto xz zstd
+mmv: bdw-gc
+moreutils: 
+mp3info: 
+mpdecimal: 
+mpfr: gmp
+mpg123: 
+mplayer: brotli fontconfig freetype gettext giflib imlib2 jpeg-turbo json-c libcaca libpng libtiff libunistring libx11 libxau libxcb libxdmcp libxext lz4 webp xorgproto xz zstd
+mtr: jansson
+musepack: libcuefile libreplaygain
+mysql-client@8.4: ca-certificates libcbor libevent libfido2 lz4 openssl@4 xz zlib-ng-compat zstd
+nbytes: 
+ncurses: 
+nettle: gmp
+nexttrace: 
+nghttp2: c-ares ca-certificates jemalloc libev libnghttp2 openssl@4
+ngrok: 
+nlohmann-json: 
+nmap: ca-certificates liblinear libssh2 lua lz4 mpdecimal openssl@4 pcre2 python@3.15 readline sqlite xz zstd
+node: abseil ada-url brotli c-ares ca-certificates fmt hdrhistogram_c icu4c@79 libffi libnghttp2 libuv llhttp lz4 merve nbytes openssl@4 readline simdjson simdutf sqlite uvwasi xz zstd
+npth: 
+ntp: ca-certificates openssl@3
+numpy: gcc gmp isl libmpc libomp lz4 mpfr openblas xz zstd
+nvm: 
+ocrmypdf: aom brotli ca-certificates cairo cffi cryptography dav1d ffmpeg fontconfig freetype fribidi gettext ghostscript giflib glib graphite2 harfbuzz icu4c@79 img2pdf jbig2dec jbig2enc jpeg-turbo json-c lame leptonica libarchive libavif libb2 libdatrie libde265 libheif libidn libimagequant libpng libraqm libthai libtiff libunistring libvmaf libvpx libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo mpdecimal mpg123 openjpeg openssl@4 opus pango pcre2 pillow pixman pngquant pybind11 pycparser pydantic python@3.15 qpdf readline rpds-py sdl2-compat sdl3 sqlite svt-av1 tesseract unpaper webp x264 x265 xorgproto xz zstd
+oniguruma: 
+onnx: abseil protobuf
+open-mpi: ca-certificates gcc gmp hwloc isl libevent libmpc lz4 mpfr openssl@4 pmix prrte xz zstd
+openblas: gcc gmp isl libmpc libomp lz4 mpfr xz zstd
+opencore-amr: 
+openexr: giflib imath jpeg-turbo libdeflate libpng libtiff lz4 openjph webp xz zstd
+openjpeg: giflib jpeg-turbo libpng libtiff little-cms2 lz4 webp xz zstd
+openjph: giflib jpeg-turbo libpng libtiff lz4 webp xz zstd
+openldap: ca-certificates openssl@4
+openmotif: brotli fontconfig freetype gettext jpeg-turbo json-c libice libpng libsm libunistring libx11 libxau libxcb libxdmcp libxext libxft libxmu libxp libxrender libxt xbitmaps xorgproto
+openssl@3: ca-certificates
+openssl@4: ca-certificates
+openvino: abseil gcc gmp hwloc isl libmpc libomp lz4 mpfr nlohmann-json numpy onnx openblas protobuf pugixml snappy tbb xz zstd
+opus: 
+opusfile: ca-certificates libogg openssl@4 opus
+orc: 
+osinfo-db: 
+p11-kit: ca-certificates libtasn1
+p7zip: 
+pango: brotli cairo fontconfig freetype fribidi gettext glib graphite2 harfbuzz icu4c@79 json-c libdatrie libpng libthai libunistring libx11 libxau libxcb libxdmcp libxext libxrender lzo pcre2 pixman xorgproto
+pcre: 
+pcre2: 
+perl: gdbm
+phodav: ca-certificates gettext glib glib-networking gmp gnutls gsettings-desktop-schemas json-c libidn2 libnghttp2 libpsl libsoup libtasn1 libunistring lz4 nettle p11-kit pcre2 readline sqlite xz zstd
+pillow: aom brotli cairo dav1d fontconfig freetype fribidi gettext giflib glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libavif libimagequant libpng libraqm libtiff libunistring libvmaf libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo openjpeg pcre2 pixman webp xorgproto xz zstd
+pinentry: gettext json-c libassuan libgpg-error libunistring
+pinentry-mac: gettext json-c libassuan libgpg-error libunistring
+pipx: ca-certificates lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+pixman: 
+pkgconf: 
+pmix: ca-certificates hwloc libevent openssl@4
+pngquant: giflib jpeg-turbo libpng libtiff little-cms2 lz4 webp xz zstd
+popt: 
+portaudio: 
+prometheus: 
+protobuf: abseil
+prrte: ca-certificates hwloc libevent openssl@4 pmix
+pugixml: 
+pwgen: 
+py3cairo: brotli cairo fontconfig freetype gettext glib json-c libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lzo pcre2 pixman xorgproto
+pybind11: 
+pycparser: 
+pydantic: 
+pyenv: autoconf ca-certificates m4 openssl@4 pkgconf readline
+pygobject3: brotli ca-certificates cairo fontconfig freetype gettext glib gobject-introspection json-c libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo mpdecimal openssl@4 pcre2 pixman pkgconf py3cairo python@3.15 readline sqlite xorgproto xz zstd
+python-gdbm@3.11: ca-certificates gdbm mpdecimal openssl@3 python@3.11 readline sqlite xz
+python-packaging: 
+python-setuptools: 
+python-tk@3.11: ca-certificates mpdecimal openssl@3 python@3.11 readline sqlite tcl-tk@8 xz
+python@3.10: ca-certificates gdbm mpdecimal openssl@3 readline sqlite xz
+python@3.11: ca-certificates mpdecimal openssl@3 readline sqlite xz
+python@3.12: ca-certificates mpdecimal openssl@3 readline sqlite xz
+python@3.13: ca-certificates mpdecimal openssl@3 readline sqlite xz
+python@3.14: ca-certificates lz4 mpdecimal openssl@4 readline sqlite xz zstd
+python@3.15: ca-certificates lz4 mpdecimal openssl@4 readline sqlite xz zstd
+qemu: ca-certificates capstone dtc gettext glib gmp gnutls jpeg-turbo json-c libidn2 libpng libslirp libssh libtasn1 libunistring libusb libyaml lz4 lzo ncurses nettle openssl@4 p11-kit pcre2 pixman snappy vde xz zstd
+qpdf: ca-certificates jpeg-turbo openssl@4
+qrencode: libpng
+qt: abseil assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext giflib glib graphite2 gumbo-parser harfbuzz hunspell icu4c@79 jpeg-turbo json-c libb2 libpng libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender litehtml lz4 lzo md4c openssl@4 pcre2 pixman protobuf qt3d qt5compat qtbase qtcanvaspainter qtcharts qtconnectivity qtdatavis3d qtdeclarative qtgraphs qtgrpc qthttpserver qtimageformats qtlanguageserver qtlocation qtlottie qtmultimedia qtnetworkauth qtpositioning qtquick3d qtquick3dphysics qtquickeffectmaker qtquicktimeline qtremoteobjects qtscxml qtsensors qtserialbus qtserialport qtshadertools qtspeech qtsvg qttasktree qttools qttranslations qtvirtualkeyboard qtwebchannel qtwebengine qtwebsockets qtwebview readline webp xorgproto xz zstd
+qt3d: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtshadertools qtsvg xorgproto xz zstd
+qt5compat: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtshadertools qtsvg xorgproto xz zstd
+qt@5: brotli freetype gettext giflib glib jpeg-turbo json-c libpng libtiff libunistring lz4 md4c pcre2 readline sqlite webp xz zstd
+qtbase: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman xorgproto xz zstd
+qtcanvaspainter: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtcharts: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtconnectivity: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase xorgproto xz zstd
+qtdatavis3d: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtdeclarative: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtsvg xorgproto xz zstd
+qtgraphs: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtquick3d qtquicktimeline qtshadertools qtsvg xorgproto xz zstd
+qtgrpc: abseil brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman protobuf qtbase qtdeclarative qtsvg xorgproto xz zstd
+qthttpserver: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg qtwebsockets xorgproto xz zstd
+qtimageformats: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext giflib glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase webp xorgproto xz zstd
+qtlanguageserver: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase xorgproto xz zstd
+qtlocation: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtpositioning qtserialport qtsvg xorgproto xz zstd
+qtlottie: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtquicktimeline qtsvg xorgproto xz zstd
+qtmultimedia: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtquick3d qtquicktimeline qtshadertools qtsvg xorgproto xz zstd
+qtnetworkauth: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase xorgproto xz zstd
+qtpositioning: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtserialport qtsvg xorgproto xz zstd
+qtquick3d: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtquicktimeline qtshadertools qtsvg xorgproto xz zstd
+qtquick3dphysics: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtquick3d qtquicktimeline qtshadertools qtsvg xorgproto xz zstd
+qtquickeffectmaker: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtquick3d qtquicktimeline qtshadertools qtsvg xorgproto xz zstd
+qtquicktimeline: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtremoteobjects: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtscxml: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtsensors: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtserialbus: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtserialport xorgproto xz zstd
+qtserialport: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase xorgproto xz zstd
+qtshadertools: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase xorgproto xz zstd
+qtspeech: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtmultimedia qtquick3d qtquicktimeline qtshadertools qtsvg xorgproto xz zstd
+qtsvg: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase xorgproto xz zstd
+qttasktree: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase xorgproto xz zstd
+qttools: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 gumbo-parser harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender litehtml lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qttranslations: 
+qtvirtualkeyboard: assimp brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz hunspell icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtmultimedia qtquick3d qtquicktimeline qtshadertools qtsvg readline xorgproto xz zstd
+qtwebchannel: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtwebengine: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 gumbo-parser harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender litehtml lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtpositioning qtserialport qtsvg qttools qtwebchannel xorgproto xz zstd
+qtwebsockets: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtsvg xorgproto xz zstd
+qtwebview: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 gumbo-parser harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender litehtml lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtdeclarative qtpositioning qtserialport qtsvg qttools qtwebchannel qtwebengine xorgproto xz zstd
+rav1e: 
+readline: 
+rename: 
+rpds-py: 
+rsync: ca-certificates gettext json-c libidn2 libunistring lz4 openssl@4 popt xxhash xz zstd
+rtmpdump: ca-certificates openssl@4
+rubberband: flac lame libogg libsamplerate libsndfile libvorbis mpg123 opus
+ruby: ca-certificates libyaml openssl@4
+s2n: ca-certificates openssl@4
+s3cmd: ca-certificates libmagic lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+sc-im: libxls libxlsxwriter libxml2 libzip lua lz4 ncurses readline xz zstd
+sdl2-compat: sdl3
+sdl3: 
+shared-mime-info: gettext glib json-c libunistring pcre2
+simdjson: 
+simdutf: icu4c@79
+snappy: 
+soapyrtlsdr: ca-certificates librtlsdr libusb lz4 mpdecimal openssl@4 python@3.15 readline soapysdr sqlite xz zstd
+soapysdr: ca-certificates lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+socat: ca-certificates openssl@4
+sox: ca-certificates flac lame libogg libpng libsndfile libvorbis mad mpg123 openssl@4 opus opusfile
+speedtest-cli: ca-certificates lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+speex: libogg
+spice-gtk: aom at-spi2-core brotli ca-certificates cairo dav1d dbus faac faad2 ffmpeg flac fontconfig freetype fribidi gdk-pixbuf gettext giflib glib glib-networking gmp gnutls gobject-introspection graphene graphite2 gsettings-desktop-schemas gstreamer gtk+3 gtk4 harfbuzz hicolor-icon-theme icu4c@79 imath jpeg-turbo json-c json-glib lame libass libcuefile libdatrie libdeflate libepoxy libidn2 libnghttp2 libnice libogg libpng libpsl libreplaygain librsvg libshout libsndfile libsodium libsoup libtasn1 libthai libtiff libunibreak libunistring libusb libusrsctp libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxrender libxtst little-cms2 lz4 lzo mpdecimal mpg123 musepack nettle opencore-amr openexr openjpeg openjph openssl@4 opus orc p11-kit pango pcre2 phodav pixman pkgconf py3cairo pygobject3 python@3.15 readline rtmpdump sdl2-compat sdl3 speex spice-protocol sqlite srt srtp svt-av1 taglib theora usbredir utf8cpp webp x264 x265 xorgproto xz zstd
+spice-protocol: 
+spundle: 
+sqlite: readline
+srt: ca-certificates openssl@4
+srtp: ca-certificates openssl@4
+stats: 
+streamlink: ca-certificates certifi libxml2 lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+streamripper: gettext glib json-c libunistring mad pcre2
+svt-av1: 
+taglib: utf8cpp
+tbb: hwloc
+tcl-tk: libtommath
+tcl-tk@8: ca-certificates openssl@3
+telnet: 
+hashicorp/tap/terraform: 
+tesseract: brotli cairo fontconfig freetype fribidi gettext giflib glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c leptonica libarchive libb2 libdatrie libpng libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo openjpeg pango pcre2 pixman webp xorgproto xz zstd
+thefuck: ca-certificates lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+theora: libogg libvorbis
+tmux: ca-certificates jemalloc libevent ncurses openssl@4 utf8proc
+trivy: 
+unbound: ca-certificates libevent libnghttp2 openssl@4
+unpaper: ca-certificates dav1d ffmpeg lame libvmaf libvpx mpg123 openssl@4 opus sdl2-compat sdl3 svt-av1 x264 x265 xz
+usb.ids: 
+usbredir: gettext glib json-c libunistring libusb pcre2
+utf8cpp: 
+utf8proc: 
+uvwasi: libuv
+vde: 
+virt-manager: adwaita-icon-theme aom at-spi2-core brotli ca-certificates cairo certifi cpio cunit cyrus-sasl dav1d dbus faac faad2 ffmpeg flac fontconfig freetype fribidi gdk-pixbuf gettext giflib glib glib-networking gmp gnutls gobject-introspection graphene graphite2 gsettings-desktop-schemas gstreamer gtk+3 gtk-vnc gtk4 gtksourceview4 harfbuzz hicolor-icon-theme icu4c@79 imath jpeg-turbo json-c json-glib krb5 lame libass libcuefile libdatrie libdeflate libepoxy libidn2 libiscsi libnghttp2 libnice libogg libosinfo libpng libpsl libreplaygain librsvg libshout libsndfile libsodium libsoup libssh2 libtasn1 libthai libtiff libunibreak libunistring libusb libusrsctp libvirt libvirt-glib libvirt-python libvmaf libvorbis libvpx libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxrender libxtst little-cms2 lz4 lzo mpdecimal mpg123 musepack nettle opencore-amr openexr openjpeg openjph openssl@4 opus orc osinfo-db p11-kit pango pcre2 phodav pixman pkgconf py3cairo pygobject3 python@3.15 readline rtmpdump sdl2-compat sdl3 simdutf speex spice-gtk spice-protocol sqlite srt srtp svt-av1 taglib theora usb.ids usbredir utf8cpp vte3 webp x264 x265 xorgproto xz zstd
+virtualenv: ca-certificates lz4 mpdecimal openssl@4 python@3.15 readline sqlite xz zstd
+volk: ca-certificates cpu_features fmt lz4 mpdecimal openssl@4 orc python@3.15 readline sqlite xz zstd
+vte3: at-spi2-core brotli ca-certificates cairo dbus fontconfig freetype fribidi gdk-pixbuf gettext giflib glib gmp gnutls graphene graphite2 gsettings-desktop-schemas gtk+3 gtk4 harfbuzz hicolor-icon-theme icu4c@79 jpeg-turbo json-c libdatrie libepoxy libidn2 libpng librsvg libtasn1 libthai libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxfixes libxi libxrender libxtst lz4 lzo nettle p11-kit pango pcre2 pixman simdutf webp xorgproto xz zstd
+watch: ncurses
+webp: giflib jpeg-turbo libpng
+wget: ca-certificates gettext json-c libidn2 libpsl libunistring openssl@4
+whois: gettext json-c libidn2 libunistring
+x264: 
+x265: 
+xbitmaps: 
+xmlto: docbook docbook-xsl gnu-getopt
+xmp: libxmp
+xorgproto: 
+xpdf: brotli ca-certificates cairo dbus double-conversion fontconfig freetype gettext glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libb2 libpng libunistring libx11 libxau libxcb libxdmcp libxext libxrender lz4 lzo md4c openssl@4 pcre2 pixman qtbase qtsvg xorgproto xz zstd
+xvid: 
+xxhash: 
+xz: 
+yq: 
+z3: 
+zeromq: libsodium
+zimg: 
+zlib-ng-compat: 
+zstd: lz4 xz

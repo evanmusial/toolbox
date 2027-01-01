@@ -1,0 +1,7 @@
+claude-code 2.1.352
+codex 0.180.0
+docker-desktop 4.103.0,249122
+google-analytics-opt-out 1.0.2
+ngrok 3.39.17,6J8G8t24u7C,a
+spundle 1.9,2025.06
+stats 3.1.6
